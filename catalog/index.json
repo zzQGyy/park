@@ -1,23 +1,21 @@
 {
   "schema_version": 1,
-  "release": "looppoint-20261211-v1",
-  "payload_published": false,
-  "reason": "Original source notices require redistribution permission; no payload uploaded.",
+  "payload_published": true,
+  "reason": "Only checkpoint .zstd images mirrored; use existing local runtime files and S/E configs.",
   "sets": [
     {
       "id": "dcfg113",
-      "size": 658288640,
-      "sha256": "e0adce9acda7bee8a67cf1940f5b80f25b53fea393ebfc502551e7e277d67f9f",
       "representatives": 113,
       "checkpoints": 100,
       "programs": 11,
       "blocked": [],
-      "manifest_sha256": "ea2de49a95b77a7cdf02c7420e006fe4610060ea9cffa457e24bf3f3b1c62796"
+      "directory": "datasets/dcfg113/checkpoints",
+      "checkpoint_bytes": 556039462,
+      "uploaded_artifact_type": "checkpoint.zstd",
+      "auxiliary_runtime_files_uploaded": false
     },
     {
       "id": "single135",
-      "size": 812697600,
-      "sha256": "7fe43d57e3d8aab896b4f92b022f9b26bd2718173e3019a0ad64d3a903becf19",
       "representatives": 135,
       "checkpoints": 121,
       "programs": 14,
@@ -30,12 +28,13 @@
           ]
         }
       ],
-      "manifest_sha256": "3f3a93f35ffd9918654710341286a817d8452b144b9464e191246894cbbe1652"
+      "directory": "datasets/single135/checkpoints",
+      "checkpoint_bytes": 687046091,
+      "uploaded_artifact_type": "checkpoint.zstd",
+      "auxiliary_runtime_files_uploaded": false
     },
     {
       "id": "multi94",
-      "size": 526909440,
-      "sha256": "71c43e91927e3d0996ab1fe75e0e40e1dff44ed6457d5fe69b1f21956f44669d",
       "representatives": 94,
       "checkpoints": 84,
       "programs": 14,
@@ -66,7 +65,14 @@
           ]
         }
       ],
-      "manifest_sha256": "41d291567bd0db498ec5fd3dd6a7859ba66d8c615c75d67a9219a9ec9022d6f8"
+      "directory": "datasets/multi94/checkpoints",
+      "checkpoint_bytes": 426085826,
+      "uploaded_artifact_type": "checkpoint.zstd",
+      "auxiliary_runtime_files_uploaded": false
     }
-  ]
+  ],
+  "payload_scope": "checkpoint_zstd_images_only",
+  "checkpoint_images": 305,
+  "checkpoint_bytes": 1669171379,
+  "dataset_version": "looppoint-20261211-v1"
 }

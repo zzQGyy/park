@@ -1,11 +1,12 @@
-Payload publication status: NOT UPLOADED.
+Payload scope: checkpoint .zstd memory-image files only, plus existing numeric
+catalog metadata and tools. No auxiliary executable or runtime files added.
 
 Original SPLASH-2 source headers permit noncommercial use/copy/modification
 with retained notices but also explicitly restrict redistribution without
 prior written permission. The checkpoint memory images contain executable
 program bytes and other runtime software. Merely exposing upstream source
 or keeping this repository public does not establish redistribution rights.
-The current operator's permission status is not known.
+This repository does not grant new rights to third-party contents.
 
 Local source inspected:
   barnes/build/rv64/profiling/obj/grav.c, initial copyright header
@@ -15,6 +16,6 @@ Upstream:
 No general software license is granted by this catalog for third-party
 contents. Before public payload publication, establish permission and retain
 applicable notices/source obligations for the benchmark and runtime components.
-Only numeric checkpoint catalog metadata and original local tools are presently
-included in this Git repository. Checkpoint image bytes, ELF files, opcode
-layouts and restorer binaries are absent.
+The repository includes checkpoint image bytes and numeric catalog metadata.
+Standalone ELF files, opcode layouts and restorer binaries are not uploaded.
+Existing third-party copyright and redistribution terms remain applicable.

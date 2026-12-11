@@ -1,9 +1,26 @@
 LoopPoint dual-hart SPLASH-2 checkpoint catalog
 
-This repository currently publishes METADATA AND TOOLS ONLY.
-No checkpoint, ELF, instruction-opcode layout, restorer binary or Release
-asset has been uploaded. Local candidate payload packages await confirmation
-of the applicable redistribution permission. See DISTRIBUTION.txt.
+This repository mirrors CHECKPOINT IMAGE FILES ONLY under datasets/.
+Existing numeric catalogs and tools are retained. No ELF, instruction-opcode
+layout, restorer binary, sync map, marker sidecar or source files are uploaded.
+
+Image path:
+  datasets/SET/checkpoints/WORKLOAD/W_REGION/checkpoint.zstd
+
+SET is dcfg113, single135 or multi94. Use catalog/SET.json for image SHA256,
+representative-to-W mapping, weights, S/E markers and known blockers.
+These are real Git binary files, not LFS pointers or symlinks.
+
+XiangShan EMU can use each image as -i input, with a compatible two-core build
+and the matching restorer already available in your environment. The example
+command below additionally requires your existing region.cfg for S/E stops.
+The checkpoint file by itself does not encode the representative's S/E stop
+configuration; several representatives can share one W checkpoint image.
+
+The verifier/prepare utility below expects a COMPLETE LOCAL PACKAGE including
+sidecars and runtime files. A clone containing only these mirrored checkpoint
+images is intentionally not such a complete package. Use your existing local
+library for those auxiliary files. No existing CI profiles were redirected.
 
 Catalog sets:
   dcfg113:  11 programs, 113 representatives, 100 W images; 0 known blockers

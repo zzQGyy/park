@@ -6599,6 +6599,8 @@
       ]
     }
   ],
-  "distribution_status": "LOCAL_PACKAGE_AWAITING_REDISTRIBUTION_PERMISSION",
-  "normal_exit_evidence": "prior QEMU restore only; not numeric oracle or performance accuracy"
+  "distribution_status": "CHECKPOINT_IMAGES_ONLY",
+  "normal_exit_evidence": "prior QEMU restore only; not numeric oracle or performance accuracy",
+  "checkpoint_mirror_root": "datasets/multi94",
+  "auxiliary_runtime_files_uploaded": false
 }
