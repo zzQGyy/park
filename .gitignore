@@ -1,0 +1,6 @@
+*.tar
+*.tar.zst
+*.zstd
+*.bin
+*.elf
+__pycache__/

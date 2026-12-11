@@ -1,0 +1,43 @@
+LoopPoint dual-hart SPLASH-2 checkpoint catalog
+
+This repository currently publishes METADATA AND TOOLS ONLY.
+No checkpoint, ELF, instruction-opcode layout, restorer binary or Release
+asset has been uploaded. Local candidate payload packages await confirmation
+of the applicable redistribution permission. See DISTRIBUTION.txt.
+
+Catalog sets:
+  dcfg113:  11 programs, 113 representatives, 100 W images; 0 known blockers
+  single135:14 programs, 135 representatives, 121 W images; Barnes/120 blocked
+  multi94:  14 programs, 94 representatives, 84 W images; Radiosity/437,502,562,618 blocked
+
+All checkpoints have two harts. single/multi describe the producer QEMU TCG
+execution mode, not the target core count. Shared W images do not merge
+representative measurements; each representative has its own S/E and weight.
+
+Once you have an authorized local payload extracted to DATASET_ROOT:
+  python3 tools/checkpoints.py --root DATASET_ROOT
+  python3 tools/checkpoints.py --root DATASET_ROOT --prepare NEW_RUN_DIR --workloads fft,barnes
+  python3 tools/checkpoints.py --root DATASET_ROOT --prepare NEW_RUN_DIR --no-diff
+
+Blank --workloads selects all programs in that dataset. The verifier checks
+all package artifacts first. Invalid known endpoints remain visible and are
+not emitted as runnable configs. No marker counts are repaired.
+
+Each generated plan.json entry identifies its checkpoint, matching restorer,
+region.cfg, multiplier and cluster_weight. With a compatible two-core EMU:
+  LP_REGION_CONFIG=/absolute/region.cfg LP_QEMU_CONTROL=keep-timers \
+    /path/to/emu -i /absolute/checkpoint.zstd -r /absolute/restorer.bin \
+    --overwrite-auto=1 --ram-size=512MB --diff /path/to/multicore-nemu.so
+
+For runtime no-diff, replace --diff and its library argument with --no-diff.
+Use an EMU built with FULL_BASIC_DIFF=1 and the feature support below.
+No-diff receipts must state differential_checking=false. Effective-work
+privilege diagnostics are incomplete; ordinary instruction/cycle metrics
+remain separate from filtered work. E completion is not program-exit or
+numerical correctness validation. Do not use fixed -I/-W as ROI boundaries.
+
+Relevant implementation revisions:
+  OpenXiangShan/XiangShan f0391ddd19cd05aadc813bb90699ee562c8547e6
+  OpenXiangShan/difftest e277b1cb772d0fece0acc13386be1c519eb7afbf
+The catalog is portable metadata; it is not yet a direct replacement for the
+existing CI's frozen /nfs profiles. No existing CI paths or live runs changed.
