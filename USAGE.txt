@@ -1,7 +1,14 @@
 LoopPoint dual-hart SPLASH-2 checkpoint datasets
 
-Each dataset directory contains the .zstd checkpoint images, the matching
-`.zstd.markers.json` counter snapshot sidecars and `runtime/restorer.bin`.
+Each W checkpoint directory contains exactly these three paired files:
+
+  checkpoint.zstd
+  checkpoint.zstd.markers.json
+  restorer.bin
+
+The restorer is duplicated by Git at each W path so you can keep it beside its
+checkpoint. It remains a separate executable passed via `-r`; it is not embedded
+inside the compressed checkpoint.
 These are actual Git objects, not Git LFS pointers or symlinks. S/E marker
 PC/count and representative weights are in `catalog/SET.json`.
 
@@ -16,13 +23,13 @@ image still have independent S/E targets and weights. Known endpoint blockers
 are preserved in the catalog and must not be treated as runnable slices.
 
 RESTORING A CHECKPOINT
-Use a dual-core EMU and the restorer from the same dataset directory. For
+Use a dual-core EMU and the restorer from the same checkpoint directory. For
 example, from the repository root:
 
   EMU=/path/to/emu-gsim
   NEMU=/path/to/riscv64-nemu-interpreter-dual-so
   CHECKPOINT=datasets/single135/checkpoints/fft/0/checkpoint.zstd
-  RESTORER=datasets/single135/runtime/restorer.bin
+  RESTORER=datasets/single135/checkpoints/fft/0/restorer.bin
 
 Differential mode:
 

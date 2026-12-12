@@ -72,7 +72,7 @@ def verify(root):
         workloads.add(w)
         images.add(case['checkpoint']['path'])
         weights[w] += case['cluster_weight']
-        for name in ['checkpoint', 'marker_snapshot', 'exclusions']:
+        for name in ['checkpoint', 'marker_snapshot', 'restorer', 'exclusions']:
             if artifacts.get(case[name]['path']) != case[name]:
                 raise ValueError('case artifact not in manifest')
         counts = {int(pc, 0): int(n) for pc, n in read(local(root, case['marker_snapshot']['path']))['pc_counts'].items()}
@@ -136,7 +136,7 @@ def main():
                 path.write_text(''.join(f'{k} {v}\n' for k, v in values.items()))
                 prepared.append({'case_id': case['case_id'], 'config': str(path),
                                  'image': str(local(root, case['checkpoint']['path'])),
-                                 'restorer': str(local(root, manifest['restorer']['path'])),
+                                 'restorer': str(local(root, case['restorer']['path'])),
                                  'multiplier': case['multiplier'], 'cluster_weight': case['cluster_weight']})
             (out / 'plan.json').write_text(json.dumps(prepared, indent=2) + '\n')
         print(json.dumps({'status': 'ARTIFACTS_VERIFIED', 'set': manifest['id'], 'selected': len(cases),
