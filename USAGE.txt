@@ -1,60 +1,59 @@
-LoopPoint dual-hart SPLASH-2 checkpoint catalog
+LoopPoint dual-hart SPLASH-2 checkpoint datasets
 
-This repository mirrors CHECKPOINT IMAGE FILES ONLY under datasets/.
-Existing numeric catalogs and tools are retained. No ELF, instruction-opcode
-layout, restorer binary, sync map, marker sidecar or source files are uploaded.
+Each dataset directory contains the .zstd checkpoint images, the matching
+`.zstd.markers.json` counter snapshot sidecars and `runtime/restorer.bin`.
+These are actual Git objects, not Git LFS pointers or symlinks. S/E marker
+PC/count and representative weights are in `catalog/SET.json`.
 
-Image path:
-  datasets/SET/checkpoints/WORKLOAD/W_REGION/checkpoint.zstd
+DATASETS
+  dcfg113    113 representatives, 100 unique W images (11 workloads)
+  single135  135 representatives, 121 unique W images (14 workloads)
+  multi94     94 representatives,  84 unique W images (14 workloads)
 
-SET is dcfg113, single135 or multi94. Use catalog/SET.json for image SHA256,
-representative-to-W mapping, weights, S/E markers and known blockers.
-These are real Git binary files, not LFS pointers or symlinks.
+The strings `single` and `multi` identify the QEMU TCG producer mode. Every
+checkpoint set is dual-hart. Representative regions that share the same W
+image still have independent S/E targets and weights. Known endpoint blockers
+are preserved in the catalog and must not be treated as runnable slices.
 
-XiangShan EMU can use each image as -i input, with a compatible two-core build
-and the matching restorer already available in your environment. The example
-command below additionally requires your existing region.cfg for S/E stops.
-The checkpoint file by itself does not encode the representative's S/E stop
-configuration; several representatives can share one W checkpoint image.
+RESTORING A CHECKPOINT
+Use a dual-core EMU and the restorer from the same dataset directory. For
+example, from the repository root:
 
-The verifier/prepare utility below expects a COMPLETE LOCAL PACKAGE including
-sidecars and runtime files. A clone containing only these mirrored checkpoint
-images is intentionally not such a complete package. Use your existing local
-library for those auxiliary files. No existing CI profiles were redirected.
+  EMU=/path/to/emu-gsim
+  NEMU=/path/to/riscv64-nemu-interpreter-dual-so
+  CHECKPOINT=datasets/single135/checkpoints/fft/0/checkpoint.zstd
+  RESTORER=datasets/single135/runtime/restorer.bin
 
-Catalog sets:
-  dcfg113:  11 programs, 113 representatives, 100 W images; 0 known blockers
-  single135:14 programs, 135 representatives, 121 W images; Barnes/120 blocked
-  multi94:  14 programs, 94 representatives, 84 W images; Radiosity/437,502,562,618 blocked
+Differential mode:
 
-All checkpoints have two harts. single/multi describe the producer QEMU TCG
-execution mode, not the target core count. Shared W images do not merge
-representative measurements; each representative has its own S/E and weight.
+  "$EMU" -i "$CHECKPOINT" -r "$RESTORER" --overwrite-auto=1 \
+    --diff "$NEMU" --ram-size=512MB
 
-Once you have an authorized local payload extracted to DATASET_ROOT:
-  python3 tools/checkpoints.py --root DATASET_ROOT
-  python3 tools/checkpoints.py --root DATASET_ROOT --prepare NEW_RUN_DIR --workloads fft,barnes
-  python3 tools/checkpoints.py --root DATASET_ROOT --prepare NEW_RUN_DIR --no-diff
+DUT-only runtime mode requires the feature branch's `FULL_BASIC_DIFF=1` EMU.
+It runs without loading NEMU:
 
-Blank --workloads selects all programs in that dataset. The verifier checks
-all package artifacts first. Invalid known endpoints remain visible and are
-not emitted as runnable configs. No marker counts are repaired.
+  "$EMU" -i "$CHECKPOINT" -r "$RESTORER" --overwrite-auto=1 \
+    --no-diff --ram-size=512MB
 
-Each generated plan.json entry identifies its checkpoint, matching restorer,
-region.cfg, multiplier and cluster_weight. With a compatible two-core EMU:
-  LP_REGION_CONFIG=/absolute/region.cfg LP_QEMU_CONTROL=keep-timers \
-    /path/to/emu -i /absolute/checkpoint.zstd -r /absolute/restorer.bin \
-    --overwrite-auto=1 --ram-size=512MB --diff /path/to/multicore-nemu.so
+STOPPING AT A REPRESENTATIVE'S E MARKER
+`-i`/`-r` restore the saved W state; they do not tell the EMU which S/E to
+measure. Load the selected representative's S/E PC/count and warmup-region
+count from `catalog/SET.json` into its LoopPoint `region.cfg`. Also restore
+the matching `checkpoint.zstd.markers.json` counter baseline for the S/E PCs.
+The marker sidecar is adjacent to its checkpoint. Keep W, S, E and baselines
+from that representative together; do not use another representative's S/E
+just because it shares the same W image.
 
-For runtime no-diff, replace --diff and its library argument with --no-diff.
-Use an EMU built with FULL_BASIC_DIFF=1 and the feature support below.
-No-diff receipts must state differential_checking=false. Effective-work
-privilege diagnostics are incomplete; ordinary instruction/cycle metrics
-remain separate from filtered work. E completion is not program-exit or
-numerical correctness validation. Do not use fixed -I/-W as ROI boundaries.
+No source ELF or opcode layout is included. DUT-only mode's fused-PC layout
+must be generated from the exact benchmark ELF using the published helper or
+your matching local profile. It requires the ELF to hash-match the catalog's
+binary SHA256. The sync-exclusion map is also not uploaded; obtain it from the
+matching local profile if you need effective-work diagnostics. Architectural
+instruction/cycle/IPC measurement is distinct from synchronization-filtered
+work. DUT-only receipts explicitly say differential correctness was not
+validated and privilege-based effective-work filtering is incomplete.
 
-Relevant implementation revisions:
-  OpenXiangShan/XiangShan f0391ddd19cd05aadc813bb90699ee562c8547e6
-  OpenXiangShan/difftest e277b1cb772d0fece0acc13386be1c519eb7afbf
-The catalog is portable metadata; it is not yet a direct replacement for the
-existing CI's frozen /nfs profiles. No existing CI paths or live runs changed.
+The package verifier/prepare helper requires a complete local package,
+including executable, ELF, instruction layout and exclusion maps; the remote
+mirror intentionally contains only checkpoint images, marker sidecars,
+restorer and catalogs. No existing `/nfs/...` CI profile paths were changed.

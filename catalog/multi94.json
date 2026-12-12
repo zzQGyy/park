@@ -10,7 +10,8 @@
   "restorer": {
     "path": "runtime/restorer.bin",
     "sha256": "dae4dba54c72ed1ce50f7fbdc9ad5e9baff41b4605e0b56423f949c2d884a2c5",
-    "size": 561528
+    "size": 561528,
+    "uploaded": true
   },
   "workloads": {
     "barnes": {
@@ -397,7 +398,8 @@
       "marker_snapshot": {
         "path": "checkpoints/barnes/37/checkpoint.zstd.markers.json",
         "sha256": "261819a01279769482162b00279637d61d932bbaee785634128ee443743fdc57",
-        "size": 517692
+        "size": 517692,
+        "uploaded": true
       },
       "exclusions": {
         "path": "workloads/barnes/sync-ranges.tsv",
@@ -451,7 +453,8 @@
       "marker_snapshot": {
         "path": "checkpoints/barnes/57/checkpoint.zstd.markers.json",
         "sha256": "f3f8e1cb6b44370660581a4dce5dfb8eac6d22219d2c7565024be04c00fc3a2f",
-        "size": 518694
+        "size": 518694,
+        "uploaded": true
       },
       "exclusions": {
         "path": "workloads/barnes/sync-ranges.tsv",
@@ -505,7 +508,8 @@
       "marker_snapshot": {
         "path": "checkpoints/barnes/59/checkpoint.zstd.markers.json",
         "sha256": "44f22d4f5efb89a1faa2f895a8a3c64ccb1ee7b46c44cb7d9a521fda31672e58",
-        "size": 531478
+        "size": 531478,
+        "uploaded": true
       },
       "exclusions": {
         "path": "workloads/barnes/sync-ranges.tsv",
@@ -559,7 +563,8 @@
       "marker_snapshot": {
         "path": "checkpoints/barnes/105/checkpoint.zstd.markers.json",
         "sha256": "d58f8635a03542755d622db1b850e568af2e51bb12af30de2d39100d6fa6e222",
-        "size": 527445
+        "size": 527445,
+        "uploaded": true
       },
       "exclusions": {
         "path": "workloads/barnes/sync-ranges.tsv",
@@ -613,7 +618,8 @@
       "marker_snapshot": {
         "path": "checkpoints/barnes/107/checkpoint.zstd.markers.json",
         "sha256": "d2c87afa457174bb66b0c43cbddd9f6b10c1230d2820b809bc163e2812b84ab0",
-        "size": 604046
+        "size": 604046,
+        "uploaded": true
       },
       "exclusions": {
         "path": "workloads/barnes/sync-ranges.tsv",
@@ -667,7 +673,8 @@
       "marker_snapshot": {
         "path": "checkpoints/barnes/117/checkpoint.zstd.markers.json",
         "sha256": "35c884188442a0abf13c60aef6daa54ff7fc220579cb417113d6db19a984e1d9",
-        "size": 590751
+        "size": 590751,
+        "uploaded": true
       },
       "exclusions": {
         "path": "workloads/barnes/sync-ranges.tsv",
@@ -721,7 +728,8 @@
       "marker_snapshot": {
         "path": "checkpoints/barnes/139/checkpoint.zstd.markers.json",
         "sha256": "6026f5d21d9491a013246085b84c6a88ac0d4e92423fe2feb7eca2a61b8bb70c",
-        "size": 543397
+        "size": 543397,
+        "uploaded": true
       },
       "exclusions": {
         "path": "workloads/barnes/sync-ranges.tsv",
@@ -775,7 +783,8 @@
       "marker_snapshot": {
         "path": "checkpoints/barnes/164/checkpoint.zstd.markers.json",
         "sha256": "ebdb075537532a2402ddab8913eb91bb1b1de32f7ee5c8d7d6124967a4bbed7f",
-        "size": 552059
+        "size": 552059,
+        "uploaded": true
       },
       "exclusions": {
         "path": "workloads/barnes/sync-ranges.tsv",
@@ -829,7 +838,8 @@
       "marker_snapshot": {
         "path": "checkpoints/barnes/166/checkpoint.zstd.markers.json",
         "sha256": "ce1a8316604b04e505ba16eded41261f0ae089b04470b9ae7217818eb029bca8",
-        "size": 605731
+        "size": 605731,
+        "uploaded": true
       },
       "exclusions": {
         "path": "workloads/barnes/sync-ranges.tsv",
@@ -883,7 +893,8 @@
       "marker_snapshot": {
         "path": "checkpoints/barnes/173/checkpoint.zstd.markers.json",
         "sha256": "ca4eb9afe77f32ae8b413ea99e357ca1f10b98118354d2c83836bd47d9b5ebb1",
-        "size": 529833
+        "size": 529833,
+        "uploaded": true
       },
       "exclusions": {
         "path": "workloads/barnes/sync-ranges.tsv",
@@ -937,7 +948,8 @@
       "marker_snapshot": {
         "path": "checkpoints/barnes/175/checkpoint.zstd.markers.json",
         "sha256": "63a16c5d595315eaa5336d79a3416254b25bc3f9dd59a3d52e5ffb8178ae4a57",
-        "size": 529103
+        "size": 529103,
+        "uploaded": true
       },
       "exclusions": {
         "path": "workloads/barnes/sync-ranges.tsv",
@@ -991,7 +1003,8 @@
       "marker_snapshot": {
         "path": "checkpoints/barnes/215/checkpoint.zstd.markers.json",
         "sha256": "241275a322d9337441fb5447a5d34c14bf6161ac2aeb39ef092a8206d4bc5ce5",
-        "size": 591149
+        "size": 591149,
+        "uploaded": true
       },
       "exclusions": {
         "path": "workloads/barnes/sync-ranges.tsv",
@@ -1045,7 +1058,8 @@
       "marker_snapshot": {
         "path": "checkpoints/cholesky/0/checkpoint.zstd.markers.json",
         "sha256": "ff2648946bcd3b4b916a474c1fe712b7c2aa10bb39b40aaa4a51d3a3db8c6778",
-        "size": 223805
+        "size": 223805,
+        "uploaded": true
       },
       "exclusions": {
         "path": "workloads/cholesky/sync-ranges.tsv",
@@ -1099,7 +1113,8 @@
       "marker_snapshot": {
         "path": "checkpoints/cholesky/0/checkpoint.zstd.markers.json",
         "sha256": "ff2648946bcd3b4b916a474c1fe712b7c2aa10bb39b40aaa4a51d3a3db8c6778",
-        "size": 223805
+        "size": 223805,
+        "uploaded": true
       },
       "exclusions": {
         "path": "workloads/cholesky/sync-ranges.tsv",
@@ -1153,7 +1168,8 @@
       "marker_snapshot": {
         "path": "checkpoints/fft/0/checkpoint.zstd.markers.json",
         "sha256": "1a09924a5df82a94d36c1761dabb0e711fed1fb72d4a2cf2060a43390e8cac50",
-        "size": 330745
+        "size": 330745,
+        "uploaded": true
       },
       "exclusions": {
         "path": "workloads/fft/sync-ranges.tsv",
@@ -1207,7 +1223,8 @@
       "marker_snapshot": {
         "path": "checkpoints/fft/0/checkpoint.zstd.markers.json",
         "sha256": "1a09924a5df82a94d36c1761dabb0e711fed1fb72d4a2cf2060a43390e8cac50",
-        "size": 330745
+        "size": 330745,
+        "uploaded": true
       },
       "exclusions": {
         "path": "workloads/fft/sync-ranges.tsv",
@@ -1261,7 +1278,8 @@
       "marker_snapshot": {
         "path": "checkpoints/fft/0/checkpoint.zstd.markers.json",
         "sha256": "1a09924a5df82a94d36c1761dabb0e711fed1fb72d4a2cf2060a43390e8cac50",
-        "size": 330745
+        "size": 330745,
+        "uploaded": true
       },
       "exclusions": {
         "path": "workloads/fft/sync-ranges.tsv",
@@ -1315,7 +1333,8 @@
       "marker_snapshot": {
         "path": "checkpoints/fmm/0/checkpoint.zstd.markers.json",
         "sha256": "0ad067dbb43c491541776602a61466c7656922b329a193a776c54286ec401681",
-        "size": 169223
+        "size": 169223,
+        "uploaded": true
       },
       "exclusions": {
         "path": "workloads/fmm/sync-ranges.tsv",
@@ -1369,7 +1388,8 @@
       "marker_snapshot": {
         "path": "checkpoints/lu_cb/22/checkpoint.zstd.markers.json",
         "sha256": "e4ce635c714d1ac9b45859882cd95a637ca8ba5c19430fd7860451299624c5ea",
-        "size": 617481
+        "size": 617481,
+        "uploaded": true
       },
       "exclusions": {
         "path": "workloads/lu_cb/sync-ranges.tsv",
@@ -1423,7 +1443,8 @@
       "marker_snapshot": {
         "path": "checkpoints/lu_cb/25/checkpoint.zstd.markers.json",
         "sha256": "0d61d1c942087988aa6a4c670ed4b6682e9a4bd44b38bfbcf91fe66ae9442626",
-        "size": 654197
+        "size": 654197,
+        "uploaded": true
       },
       "exclusions": {
         "path": "workloads/lu_cb/sync-ranges.tsv",
@@ -1477,7 +1498,8 @@
       "marker_snapshot": {
         "path": "checkpoints/lu_ncb/0/checkpoint.zstd.markers.json",
         "sha256": "ed09850ac58d4e6b9dff250319075a3d93627f693ee7784c31bae8ebb8cb0cc1",
-        "size": 330605
+        "size": 330605,
+        "uploaded": true
       },
       "exclusions": {
         "path": "workloads/lu_ncb/sync-ranges.tsv",
@@ -1531,7 +1553,8 @@
       "marker_snapshot": {
         "path": "checkpoints/lu_ncb/0/checkpoint.zstd.markers.json",
         "sha256": "ed09850ac58d4e6b9dff250319075a3d93627f693ee7784c31bae8ebb8cb0cc1",
-        "size": 330605
+        "size": 330605,
+        "uploaded": true
       },
       "exclusions": {
         "path": "workloads/lu_ncb/sync-ranges.tsv",
@@ -1585,7 +1608,8 @@
       "marker_snapshot": {
         "path": "checkpoints/lu_ncb/4/checkpoint.zstd.markers.json",
         "sha256": "c9484db16e4cd4ff61237726ee0f0ebc13bda022bf0f7568e89ad82cb27bfe1d",
-        "size": 652061
+        "size": 652061,
+        "uploaded": true
       },
       "exclusions": {
         "path": "workloads/lu_ncb/sync-ranges.tsv",
@@ -1639,7 +1663,8 @@
       "marker_snapshot": {
         "path": "checkpoints/lu_ncb/5/checkpoint.zstd.markers.json",
         "sha256": "af9728e406be5e8bf05dfbcfbc323f63a05378aa364c93cfc3a25bd2f497ba23",
-        "size": 650951
+        "size": 650951,
+        "uploaded": true
       },
       "exclusions": {
         "path": "workloads/lu_ncb/sync-ranges.tsv",
@@ -1693,7 +1718,8 @@
       "marker_snapshot": {
         "path": "checkpoints/lu_ncb/7/checkpoint.zstd.markers.json",
         "sha256": "42009cd9dc94b186ccb28307a518df8712272abe23209d09fd3a2aaa3797c4fe",
-        "size": 612448
+        "size": 612448,
+        "uploaded": true
       },
       "exclusions": {
         "path": "workloads/lu_ncb/sync-ranges.tsv",
@@ -1747,7 +1773,8 @@
       "marker_snapshot": {
         "path": "checkpoints/lu_ncb/9/checkpoint.zstd.markers.json",
         "sha256": "a9b83ff8a2a0b302fc89668fe86a81eb9144185f612853f8713f751cceaaee7c",
-        "size": 623111
+        "size": 623111,
+        "uploaded": true
       },
       "exclusions": {
         "path": "workloads/lu_ncb/sync-ranges.tsv",
@@ -1801,7 +1828,8 @@
       "marker_snapshot": {
         "path": "checkpoints/lu_ncb/10/checkpoint.zstd.markers.json",
         "sha256": "c27c3cfe3cabf52396f33931b88dad05abaa6f426ebe1adeea72496b62402a50",
-        "size": 627582
+        "size": 627582,
+        "uploaded": true
       },
       "exclusions": {
         "path": "workloads/lu_ncb/sync-ranges.tsv",
@@ -1855,7 +1883,8 @@
       "marker_snapshot": {
         "path": "checkpoints/lu_ncb/11/checkpoint.zstd.markers.json",
         "sha256": "d49dedd39a57a8b98d88579f871f7245a0d24cf688915f2e36424319f49b1ecb",
-        "size": 625293
+        "size": 625293,
+        "uploaded": true
       },
       "exclusions": {
         "path": "workloads/lu_ncb/sync-ranges.tsv",
@@ -1909,7 +1938,8 @@
       "marker_snapshot": {
         "path": "checkpoints/lu_ncb/12/checkpoint.zstd.markers.json",
         "sha256": "c7f69bffc6c517b204cf16df65645592ae0ddea16b552456802d942350704960",
-        "size": 630150
+        "size": 630150,
+        "uploaded": true
       },
       "exclusions": {
         "path": "workloads/lu_ncb/sync-ranges.tsv",
@@ -1963,7 +1993,8 @@
       "marker_snapshot": {
         "path": "checkpoints/lu_ncb/15/checkpoint.zstd.markers.json",
         "sha256": "8bd588e86167943a02b9b4b2fa814a3162079121f83700291a14120ee9b0cb64",
-        "size": 688650
+        "size": 688650,
+        "uploaded": true
       },
       "exclusions": {
         "path": "workloads/lu_ncb/sync-ranges.tsv",
@@ -2017,7 +2048,8 @@
       "marker_snapshot": {
         "path": "checkpoints/lu_ncb/16/checkpoint.zstd.markers.json",
         "sha256": "1e631912001db84870130c7a2b35667a4675227dbf4a679883bb97afd688c1fd",
-        "size": 697090
+        "size": 697090,
+        "uploaded": true
       },
       "exclusions": {
         "path": "workloads/lu_ncb/sync-ranges.tsv",
@@ -2071,7 +2103,8 @@
       "marker_snapshot": {
         "path": "checkpoints/lu_ncb/17/checkpoint.zstd.markers.json",
         "sha256": "746ef5682d5b23c3d53dcab8d6748b83425b72dd6af53288a99ca614505fd4d7",
-        "size": 673194
+        "size": 673194,
+        "uploaded": true
       },
       "exclusions": {
         "path": "workloads/lu_ncb/sync-ranges.tsv",
@@ -2125,7 +2158,8 @@
       "marker_snapshot": {
         "path": "checkpoints/lu_ncb/19/checkpoint.zstd.markers.json",
         "sha256": "8dcee2fee552eb46b9511bc4b908d332c280ab2c8cb7322c501f41aaeb2ec5ec",
-        "size": 673053
+        "size": 673053,
+        "uploaded": true
       },
       "exclusions": {
         "path": "workloads/lu_ncb/sync-ranges.tsv",
@@ -2179,7 +2213,8 @@
       "marker_snapshot": {
         "path": "checkpoints/lu_ncb/20/checkpoint.zstd.markers.json",
         "sha256": "70ff49f4cb7f76bae7ca3c3788f25bb9262420595ba519bbb88340e3619ce609",
-        "size": 618981
+        "size": 618981,
+        "uploaded": true
       },
       "exclusions": {
         "path": "workloads/lu_ncb/sync-ranges.tsv",
@@ -2233,7 +2268,8 @@
       "marker_snapshot": {
         "path": "checkpoints/lu_ncb/21/checkpoint.zstd.markers.json",
         "sha256": "c62f9855bfeeb36f4f08c08efebd18d2ef14bf54c6bb12530d317c9ea808ec95",
-        "size": 689933
+        "size": 689933,
+        "uploaded": true
       },
       "exclusions": {
         "path": "workloads/lu_ncb/sync-ranges.tsv",
@@ -2287,7 +2323,8 @@
       "marker_snapshot": {
         "path": "checkpoints/lu_ncb/23/checkpoint.zstd.markers.json",
         "sha256": "a326844006e2a7880f392e41f9ce4a13fa2a3b1b2830afc386bed3ec62eb75f0",
-        "size": 630495
+        "size": 630495,
+        "uploaded": true
       },
       "exclusions": {
         "path": "workloads/lu_ncb/sync-ranges.tsv",
@@ -2341,7 +2378,8 @@
       "marker_snapshot": {
         "path": "checkpoints/lu_ncb/24/checkpoint.zstd.markers.json",
         "sha256": "67540d46d5756788b89f02922f6adba4812041c424aad10fbcb69f109f43401c",
-        "size": 673419
+        "size": 673419,
+        "uploaded": true
       },
       "exclusions": {
         "path": "workloads/lu_ncb/sync-ranges.tsv",
@@ -2395,7 +2433,8 @@
       "marker_snapshot": {
         "path": "checkpoints/lu_ncb/25/checkpoint.zstd.markers.json",
         "sha256": "5b7c252ef2216e352ce54e240b5e8ba39fb235a652d13a2a9b1dfc7ef037f4a5",
-        "size": 680940
+        "size": 680940,
+        "uploaded": true
       },
       "exclusions": {
         "path": "workloads/lu_ncb/sync-ranges.tsv",
@@ -2449,7 +2488,8 @@
       "marker_snapshot": {
         "path": "checkpoints/lu_ncb/26/checkpoint.zstd.markers.json",
         "sha256": "ed22af527a0df34fb641f4636e4c0dbc8cadde691648c62e48f12bf5203916b3",
-        "size": 624848
+        "size": 624848,
+        "uploaded": true
       },
       "exclusions": {
         "path": "workloads/lu_ncb/sync-ranges.tsv",
@@ -2503,7 +2543,8 @@
       "marker_snapshot": {
         "path": "checkpoints/ocean_cp/4/checkpoint.zstd.markers.json",
         "sha256": "50bab95726e4981e0355fe1e2f402a7e724a577dde6b24e6d219809b20ee7f22",
-        "size": 557161
+        "size": 557161,
+        "uploaded": true
       },
       "exclusions": {
         "path": "workloads/ocean_cp/sync-ranges.tsv",
@@ -2557,7 +2598,8 @@
       "marker_snapshot": {
         "path": "checkpoints/ocean_cp/25/checkpoint.zstd.markers.json",
         "sha256": "9a16b708469eba57f9135f3cbec1f3857eb3f3a9fdce11000ae99bebc9f76a77",
-        "size": 746774
+        "size": 746774,
+        "uploaded": true
       },
       "exclusions": {
         "path": "workloads/ocean_cp/sync-ranges.tsv",
@@ -2611,7 +2653,8 @@
       "marker_snapshot": {
         "path": "checkpoints/ocean_cp/27/checkpoint.zstd.markers.json",
         "sha256": "744b063364971cb0b5ef4be092810a0f613478643c760b2ad4f2c3201b732a23",
-        "size": 746655
+        "size": 746655,
+        "uploaded": true
       },
       "exclusions": {
         "path": "workloads/ocean_cp/sync-ranges.tsv",
@@ -2665,7 +2708,8 @@
       "marker_snapshot": {
         "path": "checkpoints/ocean_cp/32/checkpoint.zstd.markers.json",
         "sha256": "08788294ed6203bbc8e299a59e78259252176c88bb80eeb9e4b3aeda6459270c",
-        "size": 722730
+        "size": 722730,
+        "uploaded": true
       },
       "exclusions": {
         "path": "workloads/ocean_cp/sync-ranges.tsv",
@@ -2719,7 +2763,8 @@
       "marker_snapshot": {
         "path": "checkpoints/ocean_cp/33/checkpoint.zstd.markers.json",
         "sha256": "7332c8c36a53aec138c825303b91691ddf021e7b900fad007214b8bc72f390d2",
-        "size": 799158
+        "size": 799158,
+        "uploaded": true
       },
       "exclusions": {
         "path": "workloads/ocean_cp/sync-ranges.tsv",
@@ -2773,7 +2818,8 @@
       "marker_snapshot": {
         "path": "checkpoints/ocean_ncp/1/checkpoint.zstd.markers.json",
         "sha256": "34472c1e9cca72e23cd9750e82ec7f2bc5562afe2b48f3e3559e53a74dc9bbba",
-        "size": 144467
+        "size": 144467,
+        "uploaded": true
       },
       "exclusions": {
         "path": "workloads/ocean_ncp/sync-ranges.tsv",
@@ -2827,7 +2873,8 @@
       "marker_snapshot": {
         "path": "checkpoints/ocean_ncp/7/checkpoint.zstd.markers.json",
         "sha256": "faec35d0d6e60ef09ef714dd4f12e49c261d4c890ad7e41c83a725aa98e256ce",
-        "size": 514579
+        "size": 514579,
+        "uploaded": true
       },
       "exclusions": {
         "path": "workloads/ocean_ncp/sync-ranges.tsv",
@@ -2881,7 +2928,8 @@
       "marker_snapshot": {
         "path": "checkpoints/ocean_ncp/19/checkpoint.zstd.markers.json",
         "sha256": "9976bb756a959862cfa89de373899641b3665b059ebe536835a2953450bfde5b",
-        "size": 652951
+        "size": 652951,
+        "uploaded": true
       },
       "exclusions": {
         "path": "workloads/ocean_ncp/sync-ranges.tsv",
@@ -2935,7 +2983,8 @@
       "marker_snapshot": {
         "path": "checkpoints/ocean_ncp/26/checkpoint.zstd.markers.json",
         "sha256": "ac787b87428a3c0f6eea112acc3b40ce3d88dc9b2eb0d3d8dd4f8b68eb46b2fd",
-        "size": 720772
+        "size": 720772,
+        "uploaded": true
       },
       "exclusions": {
         "path": "workloads/ocean_ncp/sync-ranges.tsv",
@@ -2989,7 +3038,8 @@
       "marker_snapshot": {
         "path": "checkpoints/ocean_ncp/32/checkpoint.zstd.markers.json",
         "sha256": "e2574d262c49161f205b9fc18f772d1f9756e4139795a34d5c9211543e3f35c3",
-        "size": 723107
+        "size": 723107,
+        "uploaded": true
       },
       "exclusions": {
         "path": "workloads/ocean_ncp/sync-ranges.tsv",
@@ -3043,7 +3093,8 @@
       "marker_snapshot": {
         "path": "checkpoints/ocean_ncp/33/checkpoint.zstd.markers.json",
         "sha256": "c77c2a41586a6b7029a68a68167bef77244b6b4db3f17c90104cb70fca6ae96d",
-        "size": 675251
+        "size": 675251,
+        "uploaded": true
       },
       "exclusions": {
         "path": "workloads/ocean_ncp/sync-ranges.tsv",
@@ -3097,7 +3148,8 @@
       "marker_snapshot": {
         "path": "checkpoints/radiosity/4/checkpoint.zstd.markers.json",
         "sha256": "ec2c376486715050a0b0ee13ca332b69152dbf097430e318cba20690529d50cf",
-        "size": 552753
+        "size": 552753,
+        "uploaded": true
       },
       "exclusions": {
         "path": "workloads/radiosity/sync-ranges.tsv",
@@ -3151,7 +3203,8 @@
       "marker_snapshot": {
         "path": "checkpoints/radiosity/31/checkpoint.zstd.markers.json",
         "sha256": "6d8a8e4c37852858ccfd3ce1308a1f789162b9f53bdc8168537cdd74f452ec3e",
-        "size": 550640
+        "size": 550640,
+        "uploaded": true
       },
       "exclusions": {
         "path": "workloads/radiosity/sync-ranges.tsv",
@@ -3205,7 +3258,8 @@
       "marker_snapshot": {
         "path": "checkpoints/radiosity/55/checkpoint.zstd.markers.json",
         "sha256": "7d9e4dabfc5ff88cf7070d65de4bc45f04da5ba78eea2772bdb8948285495497",
-        "size": 552974
+        "size": 552974,
+        "uploaded": true
       },
       "exclusions": {
         "path": "workloads/radiosity/sync-ranges.tsv",
@@ -3259,7 +3313,8 @@
       "marker_snapshot": {
         "path": "checkpoints/radiosity/64/checkpoint.zstd.markers.json",
         "sha256": "2171bc04acb57063cac48d87e5d31b0ff1b7fe1c9aa2cafd0578e6bdf6ae2a73",
-        "size": 552010
+        "size": 552010,
+        "uploaded": true
       },
       "exclusions": {
         "path": "workloads/radiosity/sync-ranges.tsv",
@@ -3313,7 +3368,8 @@
       "marker_snapshot": {
         "path": "checkpoints/radiosity/230/checkpoint.zstd.markers.json",
         "sha256": "ab2166f1c605ffb5bb4715dcc2a6ef8cf044617487fd5de2bd947d7a7dfeea02",
-        "size": 553941
+        "size": 553941,
+        "uploaded": true
       },
       "exclusions": {
         "path": "workloads/radiosity/sync-ranges.tsv",
@@ -3367,7 +3423,8 @@
       "marker_snapshot": {
         "path": "checkpoints/radiosity/273/checkpoint.zstd.markers.json",
         "sha256": "8c11db893d4cbe424dffd2bb79795bf3d739b2a41bdcf92c578f0b891a6d3dda",
-        "size": 561250
+        "size": 561250,
+        "uploaded": true
       },
       "exclusions": {
         "path": "workloads/radiosity/sync-ranges.tsv",
@@ -3421,7 +3478,8 @@
       "marker_snapshot": {
         "path": "checkpoints/radiosity/341/checkpoint.zstd.markers.json",
         "sha256": "3baf978f7b0c9d7ca612a6ea482b634e9adeba3bec0425d1c7f868893f132246",
-        "size": 555884
+        "size": 555884,
+        "uploaded": true
       },
       "exclusions": {
         "path": "workloads/radiosity/sync-ranges.tsv",
@@ -3475,7 +3533,8 @@
       "marker_snapshot": {
         "path": "checkpoints/radiosity/387/checkpoint.zstd.markers.json",
         "sha256": "b104a4002d08301865212812a0b2512d4315720155779f308ff808d3d22db4ec",
-        "size": 556102
+        "size": 556102,
+        "uploaded": true
       },
       "exclusions": {
         "path": "workloads/radiosity/sync-ranges.tsv",
@@ -3529,7 +3588,8 @@
       "marker_snapshot": {
         "path": "checkpoints/radiosity/437/checkpoint.zstd.markers.json",
         "sha256": "ad708a41ea15f6b5e9a6a6f19076ee181fa257ca7fa56fa6288ac8b9a8e317f5",
-        "size": 567916
+        "size": 567916,
+        "uploaded": true
       },
       "exclusions": {
         "path": "workloads/radiosity/sync-ranges.tsv",
@@ -3586,7 +3646,8 @@
       "marker_snapshot": {
         "path": "checkpoints/radiosity/502/checkpoint.zstd.markers.json",
         "sha256": "5fb077af3782126becc1533a99b774ad591bc9f6fb18c2034312f0a1e7d092ee",
-        "size": 556208
+        "size": 556208,
+        "uploaded": true
       },
       "exclusions": {
         "path": "workloads/radiosity/sync-ranges.tsv",
@@ -3642,7 +3703,8 @@
       "marker_snapshot": {
         "path": "checkpoints/radiosity/512/checkpoint.zstd.markers.json",
         "sha256": "6b83f1d74569deac0559fda7308df0fb9bcf0562810138f44a2dfe43e3ce6937",
-        "size": 557709
+        "size": 557709,
+        "uploaded": true
       },
       "exclusions": {
         "path": "workloads/radiosity/sync-ranges.tsv",
@@ -3696,7 +3758,8 @@
       "marker_snapshot": {
         "path": "checkpoints/radiosity/562/checkpoint.zstd.markers.json",
         "sha256": "28c4bcae3eaf3ab95502581d6e63b596ac536f443ec19d2f23279a9b7c391a60",
-        "size": 567138
+        "size": 567138,
+        "uploaded": true
       },
       "exclusions": {
         "path": "workloads/radiosity/sync-ranges.tsv",
@@ -3752,7 +3815,8 @@
       "marker_snapshot": {
         "path": "checkpoints/radiosity/618/checkpoint.zstd.markers.json",
         "sha256": "dde768715aa0c149a79a746d6ed4d2805f8cafd91ec74f76c358de615c850d6f",
-        "size": 567614
+        "size": 567614,
+        "uploaded": true
       },
       "exclusions": {
         "path": "workloads/radiosity/sync-ranges.tsv",
@@ -3808,7 +3872,8 @@
       "marker_snapshot": {
         "path": "checkpoints/radiosity/637/checkpoint.zstd.markers.json",
         "sha256": "df43b187c09d1d15e8bda235a0b3e4a5b2a8240e02f1f43d5a3cc4ac3e702342",
-        "size": 566462
+        "size": 566462,
+        "uploaded": true
       },
       "exclusions": {
         "path": "workloads/radiosity/sync-ranges.tsv",
@@ -3862,7 +3927,8 @@
       "marker_snapshot": {
         "path": "checkpoints/radiosity/707/checkpoint.zstd.markers.json",
         "sha256": "b023d0eb2ec0d227451165adefe0ee3f92f6aba566038ff72708159015ef8eff",
-        "size": 618824
+        "size": 618824,
+        "uploaded": true
       },
       "exclusions": {
         "path": "workloads/radiosity/sync-ranges.tsv",
@@ -3916,7 +3982,8 @@
       "marker_snapshot": {
         "path": "checkpoints/radiosity/715/checkpoint.zstd.markers.json",
         "sha256": "35231fda796e4b59ffc0ebb5a23bdf4139d587094dfb9f4acd07b188b5870437",
-        "size": 558560
+        "size": 558560,
+        "uploaded": true
       },
       "exclusions": {
         "path": "workloads/radiosity/sync-ranges.tsv",
@@ -3970,7 +4037,8 @@
       "marker_snapshot": {
         "path": "checkpoints/radiosity/721/checkpoint.zstd.markers.json",
         "sha256": "871525178157b7690b0770cd0462a7e43ab491af15fc10d0dddf6c097edc4d79",
-        "size": 559548
+        "size": 559548,
+        "uploaded": true
       },
       "exclusions": {
         "path": "workloads/radiosity/sync-ranges.tsv",
@@ -4024,7 +4092,8 @@
       "marker_snapshot": {
         "path": "checkpoints/radiosity/756/checkpoint.zstd.markers.json",
         "sha256": "43114e20be4be8186cfac869d15373b907f9b17b0caf02778cbc0509d6d3188e",
-        "size": 636528
+        "size": 636528,
+        "uploaded": true
       },
       "exclusions": {
         "path": "workloads/radiosity/sync-ranges.tsv",
@@ -4078,7 +4147,8 @@
       "marker_snapshot": {
         "path": "checkpoints/radiosity/770/checkpoint.zstd.markers.json",
         "sha256": "a8d1c80b61fcc6387f26bca03126afdcf57c85a06cccbcf70bea0d1d8c079bdd",
-        "size": 569045
+        "size": 569045,
+        "uploaded": true
       },
       "exclusions": {
         "path": "workloads/radiosity/sync-ranges.tsv",
@@ -4132,7 +4202,8 @@
       "marker_snapshot": {
         "path": "checkpoints/radix/0/checkpoint.zstd.markers.json",
         "sha256": "440c6fbe5ea13fee85fc55380aff3e97bae5e9881d3839dc2e8d5c45f54d602d",
-        "size": 144507
+        "size": 144507,
+        "uploaded": true
       },
       "exclusions": {
         "path": "workloads/radix/sync-ranges.tsv",
@@ -4186,7 +4257,8 @@
       "marker_snapshot": {
         "path": "checkpoints/radix/0/checkpoint.zstd.markers.json",
         "sha256": "440c6fbe5ea13fee85fc55380aff3e97bae5e9881d3839dc2e8d5c45f54d602d",
-        "size": 144507
+        "size": 144507,
+        "uploaded": true
       },
       "exclusions": {
         "path": "workloads/radix/sync-ranges.tsv",
@@ -4240,7 +4312,8 @@
       "marker_snapshot": {
         "path": "checkpoints/radix/0/checkpoint.zstd.markers.json",
         "sha256": "440c6fbe5ea13fee85fc55380aff3e97bae5e9881d3839dc2e8d5c45f54d602d",
-        "size": 144507
+        "size": 144507,
+        "uploaded": true
       },
       "exclusions": {
         "path": "workloads/radix/sync-ranges.tsv",
@@ -4294,7 +4367,8 @@
       "marker_snapshot": {
         "path": "checkpoints/radix/0/checkpoint.zstd.markers.json",
         "sha256": "440c6fbe5ea13fee85fc55380aff3e97bae5e9881d3839dc2e8d5c45f54d602d",
-        "size": 144507
+        "size": 144507,
+        "uploaded": true
       },
       "exclusions": {
         "path": "workloads/radix/sync-ranges.tsv",
@@ -4348,7 +4422,8 @@
       "marker_snapshot": {
         "path": "checkpoints/radix/4/checkpoint.zstd.markers.json",
         "sha256": "38e528c7805ba4c50f16a3855b88b583cf4ced703d2723ae123e08415b3020f3",
-        "size": 525011
+        "size": 525011,
+        "uploaded": true
       },
       "exclusions": {
         "path": "workloads/radix/sync-ranges.tsv",
@@ -4402,7 +4477,8 @@
       "marker_snapshot": {
         "path": "checkpoints/raytrace/11/checkpoint.zstd.markers.json",
         "sha256": "2f685570390052b38af68365d4de4c672fb0c2d0d80c4266fb44a4b47c254b59",
-        "size": 603284
+        "size": 603284,
+        "uploaded": true
       },
       "exclusions": {
         "path": "workloads/raytrace/sync-ranges.tsv",
@@ -4456,7 +4532,8 @@
       "marker_snapshot": {
         "path": "checkpoints/raytrace/12/checkpoint.zstd.markers.json",
         "sha256": "d1311088d35ef8346f5a6eab8165a3571635389fc307a224fd8d55e758115ce5",
-        "size": 659239
+        "size": 659239,
+        "uploaded": true
       },
       "exclusions": {
         "path": "workloads/raytrace/sync-ranges.tsv",
@@ -4510,7 +4587,8 @@
       "marker_snapshot": {
         "path": "checkpoints/volrend/0/checkpoint.zstd.markers.json",
         "sha256": "1c51e01d97d43d992b5685bf6195880df5938e6d880654fa2fc300e18e1f6ec3",
-        "size": 441201
+        "size": 441201,
+        "uploaded": true
       },
       "exclusions": {
         "path": "workloads/volrend/sync-ranges.tsv",
@@ -4564,7 +4642,8 @@
       "marker_snapshot": {
         "path": "checkpoints/volrend/0/checkpoint.zstd.markers.json",
         "sha256": "1c51e01d97d43d992b5685bf6195880df5938e6d880654fa2fc300e18e1f6ec3",
-        "size": 441201
+        "size": 441201,
+        "uploaded": true
       },
       "exclusions": {
         "path": "workloads/volrend/sync-ranges.tsv",
@@ -4618,7 +4697,8 @@
       "marker_snapshot": {
         "path": "checkpoints/volrend/0/checkpoint.zstd.markers.json",
         "sha256": "1c51e01d97d43d992b5685bf6195880df5938e6d880654fa2fc300e18e1f6ec3",
-        "size": 441201
+        "size": 441201,
+        "uploaded": true
       },
       "exclusions": {
         "path": "workloads/volrend/sync-ranges.tsv",
@@ -4672,7 +4752,8 @@
       "marker_snapshot": {
         "path": "checkpoints/volrend/0/checkpoint.zstd.markers.json",
         "sha256": "1c51e01d97d43d992b5685bf6195880df5938e6d880654fa2fc300e18e1f6ec3",
-        "size": 441201
+        "size": 441201,
+        "uploaded": true
       },
       "exclusions": {
         "path": "workloads/volrend/sync-ranges.tsv",
@@ -4726,7 +4807,8 @@
       "marker_snapshot": {
         "path": "checkpoints/volrend/4/checkpoint.zstd.markers.json",
         "sha256": "b681d679b416b8ba039459b151e82502b891618e1984cfe03c5dd0b4c30613aa",
-        "size": 499477
+        "size": 499477,
+        "uploaded": true
       },
       "exclusions": {
         "path": "workloads/volrend/sync-ranges.tsv",
@@ -4780,7 +4862,8 @@
       "marker_snapshot": {
         "path": "checkpoints/water_nsquared/3/checkpoint.zstd.markers.json",
         "sha256": "e56718261bb504a56b2de6ae9724d6b986e532b52651cb0c0d0f7dbe7ba63933",
-        "size": 458240
+        "size": 458240,
+        "uploaded": true
       },
       "exclusions": {
         "path": "workloads/water_nsquared/sync-ranges.tsv",
@@ -4834,7 +4917,8 @@
       "marker_snapshot": {
         "path": "checkpoints/water_nsquared/16/checkpoint.zstd.markers.json",
         "sha256": "558887430f3a63be7928809ebd694a13dc021afe3d44e6903a1472a9d1e78f38",
-        "size": 541766
+        "size": 541766,
+        "uploaded": true
       },
       "exclusions": {
         "path": "workloads/water_nsquared/sync-ranges.tsv",
@@ -4888,7 +4972,8 @@
       "marker_snapshot": {
         "path": "checkpoints/water_nsquared/20/checkpoint.zstd.markers.json",
         "sha256": "1979d9403c5ad8e509a8affd923ff2e539daa76cfad376d519da4c153c132010",
-        "size": 506924
+        "size": 506924,
+        "uploaded": true
       },
       "exclusions": {
         "path": "workloads/water_nsquared/sync-ranges.tsv",
@@ -4942,7 +5027,8 @@
       "marker_snapshot": {
         "path": "checkpoints/water_nsquared/21/checkpoint.zstd.markers.json",
         "sha256": "4212e83c13614503d033011700f420307af9e905a50e8c8429ba6c69533b08e8",
-        "size": 565489
+        "size": 565489,
+        "uploaded": true
       },
       "exclusions": {
         "path": "workloads/water_nsquared/sync-ranges.tsv",
@@ -4996,7 +5082,8 @@
       "marker_snapshot": {
         "path": "checkpoints/water_nsquared/25/checkpoint.zstd.markers.json",
         "sha256": "f72ec6777f840215380b2ca6d06a01f1549e50001bdf84afc421ca6833746cac",
-        "size": 570725
+        "size": 570725,
+        "uploaded": true
       },
       "exclusions": {
         "path": "workloads/water_nsquared/sync-ranges.tsv",
@@ -5050,7 +5137,8 @@
       "marker_snapshot": {
         "path": "checkpoints/water_nsquared/28/checkpoint.zstd.markers.json",
         "sha256": "0db21b1e7e5cbcff673b892f691ff255fbc92670819b78e41e5926ca04ea6e39",
-        "size": 480344
+        "size": 480344,
+        "uploaded": true
       },
       "exclusions": {
         "path": "workloads/water_nsquared/sync-ranges.tsv",
@@ -5104,7 +5192,8 @@
       "marker_snapshot": {
         "path": "checkpoints/water_nsquared/39/checkpoint.zstd.markers.json",
         "sha256": "9b7b44b232b1a328d164f403b2c50f9e9080258bfb1ad57e535dd881d9f99c15",
-        "size": 577989
+        "size": 577989,
+        "uploaded": true
       },
       "exclusions": {
         "path": "workloads/water_nsquared/sync-ranges.tsv",
@@ -5158,7 +5247,8 @@
       "marker_snapshot": {
         "path": "checkpoints/water_nsquared/45/checkpoint.zstd.markers.json",
         "sha256": "738daee998109ea4dd15d40ba89ae6f1d8fbe7eb92c7d07af6ed1111892b96ef",
-        "size": 530215
+        "size": 530215,
+        "uploaded": true
       },
       "exclusions": {
         "path": "workloads/water_nsquared/sync-ranges.tsv",
@@ -5212,7 +5302,8 @@
       "marker_snapshot": {
         "path": "checkpoints/water_nsquared/46/checkpoint.zstd.markers.json",
         "sha256": "80f002a22b50f0792121eb5b136304639308dceb33d1f71fe6ee42125f7194ff",
-        "size": 496502
+        "size": 496502,
+        "uploaded": true
       },
       "exclusions": {
         "path": "workloads/water_nsquared/sync-ranges.tsv",
@@ -5266,7 +5357,8 @@
       "marker_snapshot": {
         "path": "checkpoints/water_spatial/10/checkpoint.zstd.markers.json",
         "sha256": "769d5dee103978f5cbd05999608da422e9682ff369562b6b345cb6844223a674",
-        "size": 590069
+        "size": 590069,
+        "uploaded": true
       },
       "exclusions": {
         "path": "workloads/water_spatial/sync-ranges.tsv",
@@ -5320,7 +5412,8 @@
       "marker_snapshot": {
         "path": "checkpoints/water_spatial/16/checkpoint.zstd.markers.json",
         "sha256": "e120b6afd2e20ae389a07b80bd496e136a1d376c9319c6b7e8f89b63fab0278c",
-        "size": 610764
+        "size": 610764,
+        "uploaded": true
       },
       "exclusions": {
         "path": "workloads/water_spatial/sync-ranges.tsv",
@@ -5374,7 +5467,8 @@
       "marker_snapshot": {
         "path": "checkpoints/water_spatial/30/checkpoint.zstd.markers.json",
         "sha256": "b189f61127c238e48cf60815cd40176a5a6fb60e03f7a459f00728925beb1224",
-        "size": 615046
+        "size": 615046,
+        "uploaded": true
       },
       "exclusions": {
         "path": "workloads/water_spatial/sync-ranges.tsv",
@@ -5428,7 +5522,8 @@
       "marker_snapshot": {
         "path": "checkpoints/water_spatial/35/checkpoint.zstd.markers.json",
         "sha256": "59279e3f155e9fb1e0ac70cea796cb91cfbfe8460db7fbac1c26d47a142c2406",
-        "size": 695188
+        "size": 695188,
+        "uploaded": true
       },
       "exclusions": {
         "path": "workloads/water_spatial/sync-ranges.tsv",
@@ -5449,7 +5544,8 @@
     {
       "path": "runtime/restorer.bin",
       "sha256": "dae4dba54c72ed1ce50f7fbdc9ad5e9baff41b4605e0b56423f949c2d884a2c5",
-      "size": 561528
+      "size": 561528,
+      "uploaded": true
     },
     {
       "path": "checkpoints/barnes/37/checkpoint.zstd",
@@ -5459,7 +5555,8 @@
     {
       "path": "checkpoints/barnes/37/checkpoint.zstd.markers.json",
       "sha256": "261819a01279769482162b00279637d61d932bbaee785634128ee443743fdc57",
-      "size": 517692
+      "size": 517692,
+      "uploaded": true
     },
     {
       "path": "workloads/barnes/sync-ranges.tsv",
@@ -5489,7 +5586,8 @@
     {
       "path": "checkpoints/barnes/57/checkpoint.zstd.markers.json",
       "sha256": "f3f8e1cb6b44370660581a4dce5dfb8eac6d22219d2c7565024be04c00fc3a2f",
-      "size": 518694
+      "size": 518694,
+      "uploaded": true
     },
     {
       "path": "checkpoints/barnes/59/checkpoint.zstd",
@@ -5499,7 +5597,8 @@
     {
       "path": "checkpoints/barnes/59/checkpoint.zstd.markers.json",
       "sha256": "44f22d4f5efb89a1faa2f895a8a3c64ccb1ee7b46c44cb7d9a521fda31672e58",
-      "size": 531478
+      "size": 531478,
+      "uploaded": true
     },
     {
       "path": "checkpoints/barnes/105/checkpoint.zstd",
@@ -5509,7 +5608,8 @@
     {
       "path": "checkpoints/barnes/105/checkpoint.zstd.markers.json",
       "sha256": "d58f8635a03542755d622db1b850e568af2e51bb12af30de2d39100d6fa6e222",
-      "size": 527445
+      "size": 527445,
+      "uploaded": true
     },
     {
       "path": "checkpoints/barnes/107/checkpoint.zstd",
@@ -5519,7 +5619,8 @@
     {
       "path": "checkpoints/barnes/107/checkpoint.zstd.markers.json",
       "sha256": "d2c87afa457174bb66b0c43cbddd9f6b10c1230d2820b809bc163e2812b84ab0",
-      "size": 604046
+      "size": 604046,
+      "uploaded": true
     },
     {
       "path": "checkpoints/barnes/117/checkpoint.zstd",
@@ -5529,7 +5630,8 @@
     {
       "path": "checkpoints/barnes/117/checkpoint.zstd.markers.json",
       "sha256": "35c884188442a0abf13c60aef6daa54ff7fc220579cb417113d6db19a984e1d9",
-      "size": 590751
+      "size": 590751,
+      "uploaded": true
     },
     {
       "path": "checkpoints/barnes/139/checkpoint.zstd",
@@ -5539,7 +5641,8 @@
     {
       "path": "checkpoints/barnes/139/checkpoint.zstd.markers.json",
       "sha256": "6026f5d21d9491a013246085b84c6a88ac0d4e92423fe2feb7eca2a61b8bb70c",
-      "size": 543397
+      "size": 543397,
+      "uploaded": true
     },
     {
       "path": "checkpoints/barnes/164/checkpoint.zstd",
@@ -5549,7 +5652,8 @@
     {
       "path": "checkpoints/barnes/164/checkpoint.zstd.markers.json",
       "sha256": "ebdb075537532a2402ddab8913eb91bb1b1de32f7ee5c8d7d6124967a4bbed7f",
-      "size": 552059
+      "size": 552059,
+      "uploaded": true
     },
     {
       "path": "checkpoints/barnes/166/checkpoint.zstd",
@@ -5559,7 +5663,8 @@
     {
       "path": "checkpoints/barnes/166/checkpoint.zstd.markers.json",
       "sha256": "ce1a8316604b04e505ba16eded41261f0ae089b04470b9ae7217818eb029bca8",
-      "size": 605731
+      "size": 605731,
+      "uploaded": true
     },
     {
       "path": "checkpoints/barnes/173/checkpoint.zstd",
@@ -5569,7 +5674,8 @@
     {
       "path": "checkpoints/barnes/173/checkpoint.zstd.markers.json",
       "sha256": "ca4eb9afe77f32ae8b413ea99e357ca1f10b98118354d2c83836bd47d9b5ebb1",
-      "size": 529833
+      "size": 529833,
+      "uploaded": true
     },
     {
       "path": "checkpoints/barnes/175/checkpoint.zstd",
@@ -5579,7 +5685,8 @@
     {
       "path": "checkpoints/barnes/175/checkpoint.zstd.markers.json",
       "sha256": "63a16c5d595315eaa5336d79a3416254b25bc3f9dd59a3d52e5ffb8178ae4a57",
-      "size": 529103
+      "size": 529103,
+      "uploaded": true
     },
     {
       "path": "checkpoints/barnes/215/checkpoint.zstd",
@@ -5589,7 +5696,8 @@
     {
       "path": "checkpoints/barnes/215/checkpoint.zstd.markers.json",
       "sha256": "241275a322d9337441fb5447a5d34c14bf6161ac2aeb39ef092a8206d4bc5ce5",
-      "size": 591149
+      "size": 591149,
+      "uploaded": true
     },
     {
       "path": "checkpoints/cholesky/0/checkpoint.zstd",
@@ -5599,7 +5707,8 @@
     {
       "path": "checkpoints/cholesky/0/checkpoint.zstd.markers.json",
       "sha256": "ff2648946bcd3b4b916a474c1fe712b7c2aa10bb39b40aaa4a51d3a3db8c6778",
-      "size": 223805
+      "size": 223805,
+      "uploaded": true
     },
     {
       "path": "workloads/cholesky/sync-ranges.tsv",
@@ -5629,7 +5738,8 @@
     {
       "path": "checkpoints/fft/0/checkpoint.zstd.markers.json",
       "sha256": "1a09924a5df82a94d36c1761dabb0e711fed1fb72d4a2cf2060a43390e8cac50",
-      "size": 330745
+      "size": 330745,
+      "uploaded": true
     },
     {
       "path": "workloads/fft/sync-ranges.tsv",
@@ -5659,7 +5769,8 @@
     {
       "path": "checkpoints/fmm/0/checkpoint.zstd.markers.json",
       "sha256": "0ad067dbb43c491541776602a61466c7656922b329a193a776c54286ec401681",
-      "size": 169223
+      "size": 169223,
+      "uploaded": true
     },
     {
       "path": "workloads/fmm/sync-ranges.tsv",
@@ -5689,7 +5800,8 @@
     {
       "path": "checkpoints/lu_cb/22/checkpoint.zstd.markers.json",
       "sha256": "e4ce635c714d1ac9b45859882cd95a637ca8ba5c19430fd7860451299624c5ea",
-      "size": 617481
+      "size": 617481,
+      "uploaded": true
     },
     {
       "path": "workloads/lu_cb/sync-ranges.tsv",
@@ -5719,7 +5831,8 @@
     {
       "path": "checkpoints/lu_cb/25/checkpoint.zstd.markers.json",
       "sha256": "0d61d1c942087988aa6a4c670ed4b6682e9a4bd44b38bfbcf91fe66ae9442626",
-      "size": 654197
+      "size": 654197,
+      "uploaded": true
     },
     {
       "path": "checkpoints/lu_ncb/0/checkpoint.zstd",
@@ -5729,7 +5842,8 @@
     {
       "path": "checkpoints/lu_ncb/0/checkpoint.zstd.markers.json",
       "sha256": "ed09850ac58d4e6b9dff250319075a3d93627f693ee7784c31bae8ebb8cb0cc1",
-      "size": 330605
+      "size": 330605,
+      "uploaded": true
     },
     {
       "path": "workloads/lu_ncb/sync-ranges.tsv",
@@ -5759,7 +5873,8 @@
     {
       "path": "checkpoints/lu_ncb/4/checkpoint.zstd.markers.json",
       "sha256": "c9484db16e4cd4ff61237726ee0f0ebc13bda022bf0f7568e89ad82cb27bfe1d",
-      "size": 652061
+      "size": 652061,
+      "uploaded": true
     },
     {
       "path": "checkpoints/lu_ncb/5/checkpoint.zstd",
@@ -5769,7 +5884,8 @@
     {
       "path": "checkpoints/lu_ncb/5/checkpoint.zstd.markers.json",
       "sha256": "af9728e406be5e8bf05dfbcfbc323f63a05378aa364c93cfc3a25bd2f497ba23",
-      "size": 650951
+      "size": 650951,
+      "uploaded": true
     },
     {
       "path": "checkpoints/lu_ncb/7/checkpoint.zstd",
@@ -5779,7 +5895,8 @@
     {
       "path": "checkpoints/lu_ncb/7/checkpoint.zstd.markers.json",
       "sha256": "42009cd9dc94b186ccb28307a518df8712272abe23209d09fd3a2aaa3797c4fe",
-      "size": 612448
+      "size": 612448,
+      "uploaded": true
     },
     {
       "path": "checkpoints/lu_ncb/9/checkpoint.zstd",
@@ -5789,7 +5906,8 @@
     {
       "path": "checkpoints/lu_ncb/9/checkpoint.zstd.markers.json",
       "sha256": "a9b83ff8a2a0b302fc89668fe86a81eb9144185f612853f8713f751cceaaee7c",
-      "size": 623111
+      "size": 623111,
+      "uploaded": true
     },
     {
       "path": "checkpoints/lu_ncb/10/checkpoint.zstd",
@@ -5799,7 +5917,8 @@
     {
       "path": "checkpoints/lu_ncb/10/checkpoint.zstd.markers.json",
       "sha256": "c27c3cfe3cabf52396f33931b88dad05abaa6f426ebe1adeea72496b62402a50",
-      "size": 627582
+      "size": 627582,
+      "uploaded": true
     },
     {
       "path": "checkpoints/lu_ncb/11/checkpoint.zstd",
@@ -5809,7 +5928,8 @@
     {
       "path": "checkpoints/lu_ncb/11/checkpoint.zstd.markers.json",
       "sha256": "d49dedd39a57a8b98d88579f871f7245a0d24cf688915f2e36424319f49b1ecb",
-      "size": 625293
+      "size": 625293,
+      "uploaded": true
     },
     {
       "path": "checkpoints/lu_ncb/12/checkpoint.zstd",
@@ -5819,7 +5939,8 @@
     {
       "path": "checkpoints/lu_ncb/12/checkpoint.zstd.markers.json",
       "sha256": "c7f69bffc6c517b204cf16df65645592ae0ddea16b552456802d942350704960",
-      "size": 630150
+      "size": 630150,
+      "uploaded": true
     },
     {
       "path": "checkpoints/lu_ncb/15/checkpoint.zstd",
@@ -5829,7 +5950,8 @@
     {
       "path": "checkpoints/lu_ncb/15/checkpoint.zstd.markers.json",
       "sha256": "8bd588e86167943a02b9b4b2fa814a3162079121f83700291a14120ee9b0cb64",
-      "size": 688650
+      "size": 688650,
+      "uploaded": true
     },
     {
       "path": "checkpoints/lu_ncb/16/checkpoint.zstd",
@@ -5839,7 +5961,8 @@
     {
       "path": "checkpoints/lu_ncb/16/checkpoint.zstd.markers.json",
       "sha256": "1e631912001db84870130c7a2b35667a4675227dbf4a679883bb97afd688c1fd",
-      "size": 697090
+      "size": 697090,
+      "uploaded": true
     },
     {
       "path": "checkpoints/lu_ncb/17/checkpoint.zstd",
@@ -5849,7 +5972,8 @@
     {
       "path": "checkpoints/lu_ncb/17/checkpoint.zstd.markers.json",
       "sha256": "746ef5682d5b23c3d53dcab8d6748b83425b72dd6af53288a99ca614505fd4d7",
-      "size": 673194
+      "size": 673194,
+      "uploaded": true
     },
     {
       "path": "checkpoints/lu_ncb/19/checkpoint.zstd",
@@ -5859,7 +5983,8 @@
     {
       "path": "checkpoints/lu_ncb/19/checkpoint.zstd.markers.json",
       "sha256": "8dcee2fee552eb46b9511bc4b908d332c280ab2c8cb7322c501f41aaeb2ec5ec",
-      "size": 673053
+      "size": 673053,
+      "uploaded": true
     },
     {
       "path": "checkpoints/lu_ncb/20/checkpoint.zstd",
@@ -5869,7 +5994,8 @@
     {
       "path": "checkpoints/lu_ncb/20/checkpoint.zstd.markers.json",
       "sha256": "70ff49f4cb7f76bae7ca3c3788f25bb9262420595ba519bbb88340e3619ce609",
-      "size": 618981
+      "size": 618981,
+      "uploaded": true
     },
     {
       "path": "checkpoints/lu_ncb/21/checkpoint.zstd",
@@ -5879,7 +6005,8 @@
     {
       "path": "checkpoints/lu_ncb/21/checkpoint.zstd.markers.json",
       "sha256": "c62f9855bfeeb36f4f08c08efebd18d2ef14bf54c6bb12530d317c9ea808ec95",
-      "size": 689933
+      "size": 689933,
+      "uploaded": true
     },
     {
       "path": "checkpoints/lu_ncb/23/checkpoint.zstd",
@@ -5889,7 +6016,8 @@
     {
       "path": "checkpoints/lu_ncb/23/checkpoint.zstd.markers.json",
       "sha256": "a326844006e2a7880f392e41f9ce4a13fa2a3b1b2830afc386bed3ec62eb75f0",
-      "size": 630495
+      "size": 630495,
+      "uploaded": true
     },
     {
       "path": "checkpoints/lu_ncb/24/checkpoint.zstd",
@@ -5899,7 +6027,8 @@
     {
       "path": "checkpoints/lu_ncb/24/checkpoint.zstd.markers.json",
       "sha256": "67540d46d5756788b89f02922f6adba4812041c424aad10fbcb69f109f43401c",
-      "size": 673419
+      "size": 673419,
+      "uploaded": true
     },
     {
       "path": "checkpoints/lu_ncb/25/checkpoint.zstd",
@@ -5909,7 +6038,8 @@
     {
       "path": "checkpoints/lu_ncb/25/checkpoint.zstd.markers.json",
       "sha256": "5b7c252ef2216e352ce54e240b5e8ba39fb235a652d13a2a9b1dfc7ef037f4a5",
-      "size": 680940
+      "size": 680940,
+      "uploaded": true
     },
     {
       "path": "checkpoints/lu_ncb/26/checkpoint.zstd",
@@ -5919,7 +6049,8 @@
     {
       "path": "checkpoints/lu_ncb/26/checkpoint.zstd.markers.json",
       "sha256": "ed22af527a0df34fb641f4636e4c0dbc8cadde691648c62e48f12bf5203916b3",
-      "size": 624848
+      "size": 624848,
+      "uploaded": true
     },
     {
       "path": "checkpoints/ocean_cp/4/checkpoint.zstd",
@@ -5929,7 +6060,8 @@
     {
       "path": "checkpoints/ocean_cp/4/checkpoint.zstd.markers.json",
       "sha256": "50bab95726e4981e0355fe1e2f402a7e724a577dde6b24e6d219809b20ee7f22",
-      "size": 557161
+      "size": 557161,
+      "uploaded": true
     },
     {
       "path": "workloads/ocean_cp/sync-ranges.tsv",
@@ -5959,7 +6091,8 @@
     {
       "path": "checkpoints/ocean_cp/25/checkpoint.zstd.markers.json",
       "sha256": "9a16b708469eba57f9135f3cbec1f3857eb3f3a9fdce11000ae99bebc9f76a77",
-      "size": 746774
+      "size": 746774,
+      "uploaded": true
     },
     {
       "path": "checkpoints/ocean_cp/27/checkpoint.zstd",
@@ -5969,7 +6102,8 @@
     {
       "path": "checkpoints/ocean_cp/27/checkpoint.zstd.markers.json",
       "sha256": "744b063364971cb0b5ef4be092810a0f613478643c760b2ad4f2c3201b732a23",
-      "size": 746655
+      "size": 746655,
+      "uploaded": true
     },
     {
       "path": "checkpoints/ocean_cp/32/checkpoint.zstd",
@@ -5979,7 +6113,8 @@
     {
       "path": "checkpoints/ocean_cp/32/checkpoint.zstd.markers.json",
       "sha256": "08788294ed6203bbc8e299a59e78259252176c88bb80eeb9e4b3aeda6459270c",
-      "size": 722730
+      "size": 722730,
+      "uploaded": true
     },
     {
       "path": "checkpoints/ocean_cp/33/checkpoint.zstd",
@@ -5989,7 +6124,8 @@
     {
       "path": "checkpoints/ocean_cp/33/checkpoint.zstd.markers.json",
       "sha256": "7332c8c36a53aec138c825303b91691ddf021e7b900fad007214b8bc72f390d2",
-      "size": 799158
+      "size": 799158,
+      "uploaded": true
     },
     {
       "path": "checkpoints/ocean_ncp/1/checkpoint.zstd",
@@ -5999,7 +6135,8 @@
     {
       "path": "checkpoints/ocean_ncp/1/checkpoint.zstd.markers.json",
       "sha256": "34472c1e9cca72e23cd9750e82ec7f2bc5562afe2b48f3e3559e53a74dc9bbba",
-      "size": 144467
+      "size": 144467,
+      "uploaded": true
     },
     {
       "path": "workloads/ocean_ncp/sync-ranges.tsv",
@@ -6029,7 +6166,8 @@
     {
       "path": "checkpoints/ocean_ncp/7/checkpoint.zstd.markers.json",
       "sha256": "faec35d0d6e60ef09ef714dd4f12e49c261d4c890ad7e41c83a725aa98e256ce",
-      "size": 514579
+      "size": 514579,
+      "uploaded": true
     },
     {
       "path": "checkpoints/ocean_ncp/19/checkpoint.zstd",
@@ -6039,7 +6177,8 @@
     {
       "path": "checkpoints/ocean_ncp/19/checkpoint.zstd.markers.json",
       "sha256": "9976bb756a959862cfa89de373899641b3665b059ebe536835a2953450bfde5b",
-      "size": 652951
+      "size": 652951,
+      "uploaded": true
     },
     {
       "path": "checkpoints/ocean_ncp/26/checkpoint.zstd",
@@ -6049,7 +6188,8 @@
     {
       "path": "checkpoints/ocean_ncp/26/checkpoint.zstd.markers.json",
       "sha256": "ac787b87428a3c0f6eea112acc3b40ce3d88dc9b2eb0d3d8dd4f8b68eb46b2fd",
-      "size": 720772
+      "size": 720772,
+      "uploaded": true
     },
     {
       "path": "checkpoints/ocean_ncp/32/checkpoint.zstd",
@@ -6059,7 +6199,8 @@
     {
       "path": "checkpoints/ocean_ncp/32/checkpoint.zstd.markers.json",
       "sha256": "e2574d262c49161f205b9fc18f772d1f9756e4139795a34d5c9211543e3f35c3",
-      "size": 723107
+      "size": 723107,
+      "uploaded": true
     },
     {
       "path": "checkpoints/ocean_ncp/33/checkpoint.zstd",
@@ -6069,7 +6210,8 @@
     {
       "path": "checkpoints/ocean_ncp/33/checkpoint.zstd.markers.json",
       "sha256": "c77c2a41586a6b7029a68a68167bef77244b6b4db3f17c90104cb70fca6ae96d",
-      "size": 675251
+      "size": 675251,
+      "uploaded": true
     },
     {
       "path": "checkpoints/radiosity/4/checkpoint.zstd",
@@ -6079,7 +6221,8 @@
     {
       "path": "checkpoints/radiosity/4/checkpoint.zstd.markers.json",
       "sha256": "ec2c376486715050a0b0ee13ca332b69152dbf097430e318cba20690529d50cf",
-      "size": 552753
+      "size": 552753,
+      "uploaded": true
     },
     {
       "path": "workloads/radiosity/sync-ranges.tsv",
@@ -6109,7 +6252,8 @@
     {
       "path": "checkpoints/radiosity/31/checkpoint.zstd.markers.json",
       "sha256": "6d8a8e4c37852858ccfd3ce1308a1f789162b9f53bdc8168537cdd74f452ec3e",
-      "size": 550640
+      "size": 550640,
+      "uploaded": true
     },
     {
       "path": "checkpoints/radiosity/55/checkpoint.zstd",
@@ -6119,7 +6263,8 @@
     {
       "path": "checkpoints/radiosity/55/checkpoint.zstd.markers.json",
       "sha256": "7d9e4dabfc5ff88cf7070d65de4bc45f04da5ba78eea2772bdb8948285495497",
-      "size": 552974
+      "size": 552974,
+      "uploaded": true
     },
     {
       "path": "checkpoints/radiosity/64/checkpoint.zstd",
@@ -6129,7 +6274,8 @@
     {
       "path": "checkpoints/radiosity/64/checkpoint.zstd.markers.json",
       "sha256": "2171bc04acb57063cac48d87e5d31b0ff1b7fe1c9aa2cafd0578e6bdf6ae2a73",
-      "size": 552010
+      "size": 552010,
+      "uploaded": true
     },
     {
       "path": "checkpoints/radiosity/230/checkpoint.zstd",
@@ -6139,7 +6285,8 @@
     {
       "path": "checkpoints/radiosity/230/checkpoint.zstd.markers.json",
       "sha256": "ab2166f1c605ffb5bb4715dcc2a6ef8cf044617487fd5de2bd947d7a7dfeea02",
-      "size": 553941
+      "size": 553941,
+      "uploaded": true
     },
     {
       "path": "checkpoints/radiosity/273/checkpoint.zstd",
@@ -6149,7 +6296,8 @@
     {
       "path": "checkpoints/radiosity/273/checkpoint.zstd.markers.json",
       "sha256": "8c11db893d4cbe424dffd2bb79795bf3d739b2a41bdcf92c578f0b891a6d3dda",
-      "size": 561250
+      "size": 561250,
+      "uploaded": true
     },
     {
       "path": "checkpoints/radiosity/341/checkpoint.zstd",
@@ -6159,7 +6307,8 @@
     {
       "path": "checkpoints/radiosity/341/checkpoint.zstd.markers.json",
       "sha256": "3baf978f7b0c9d7ca612a6ea482b634e9adeba3bec0425d1c7f868893f132246",
-      "size": 555884
+      "size": 555884,
+      "uploaded": true
     },
     {
       "path": "checkpoints/radiosity/387/checkpoint.zstd",
@@ -6169,7 +6318,8 @@
     {
       "path": "checkpoints/radiosity/387/checkpoint.zstd.markers.json",
       "sha256": "b104a4002d08301865212812a0b2512d4315720155779f308ff808d3d22db4ec",
-      "size": 556102
+      "size": 556102,
+      "uploaded": true
     },
     {
       "path": "checkpoints/radiosity/437/checkpoint.zstd",
@@ -6179,7 +6329,8 @@
     {
       "path": "checkpoints/radiosity/437/checkpoint.zstd.markers.json",
       "sha256": "ad708a41ea15f6b5e9a6a6f19076ee181fa257ca7fa56fa6288ac8b9a8e317f5",
-      "size": 567916
+      "size": 567916,
+      "uploaded": true
     },
     {
       "path": "checkpoints/radiosity/502/checkpoint.zstd",
@@ -6189,7 +6340,8 @@
     {
       "path": "checkpoints/radiosity/502/checkpoint.zstd.markers.json",
       "sha256": "5fb077af3782126becc1533a99b774ad591bc9f6fb18c2034312f0a1e7d092ee",
-      "size": 556208
+      "size": 556208,
+      "uploaded": true
     },
     {
       "path": "checkpoints/radiosity/512/checkpoint.zstd",
@@ -6199,7 +6351,8 @@
     {
       "path": "checkpoints/radiosity/512/checkpoint.zstd.markers.json",
       "sha256": "6b83f1d74569deac0559fda7308df0fb9bcf0562810138f44a2dfe43e3ce6937",
-      "size": 557709
+      "size": 557709,
+      "uploaded": true
     },
     {
       "path": "checkpoints/radiosity/562/checkpoint.zstd",
@@ -6209,7 +6362,8 @@
     {
       "path": "checkpoints/radiosity/562/checkpoint.zstd.markers.json",
       "sha256": "28c4bcae3eaf3ab95502581d6e63b596ac536f443ec19d2f23279a9b7c391a60",
-      "size": 567138
+      "size": 567138,
+      "uploaded": true
     },
     {
       "path": "checkpoints/radiosity/618/checkpoint.zstd",
@@ -6219,7 +6373,8 @@
     {
       "path": "checkpoints/radiosity/618/checkpoint.zstd.markers.json",
       "sha256": "dde768715aa0c149a79a746d6ed4d2805f8cafd91ec74f76c358de615c850d6f",
-      "size": 567614
+      "size": 567614,
+      "uploaded": true
     },
     {
       "path": "checkpoints/radiosity/637/checkpoint.zstd",
@@ -6229,7 +6384,8 @@
     {
       "path": "checkpoints/radiosity/637/checkpoint.zstd.markers.json",
       "sha256": "df43b187c09d1d15e8bda235a0b3e4a5b2a8240e02f1f43d5a3cc4ac3e702342",
-      "size": 566462
+      "size": 566462,
+      "uploaded": true
     },
     {
       "path": "checkpoints/radiosity/707/checkpoint.zstd",
@@ -6239,7 +6395,8 @@
     {
       "path": "checkpoints/radiosity/707/checkpoint.zstd.markers.json",
       "sha256": "b023d0eb2ec0d227451165adefe0ee3f92f6aba566038ff72708159015ef8eff",
-      "size": 618824
+      "size": 618824,
+      "uploaded": true
     },
     {
       "path": "checkpoints/radiosity/715/checkpoint.zstd",
@@ -6249,7 +6406,8 @@
     {
       "path": "checkpoints/radiosity/715/checkpoint.zstd.markers.json",
       "sha256": "35231fda796e4b59ffc0ebb5a23bdf4139d587094dfb9f4acd07b188b5870437",
-      "size": 558560
+      "size": 558560,
+      "uploaded": true
     },
     {
       "path": "checkpoints/radiosity/721/checkpoint.zstd",
@@ -6259,7 +6417,8 @@
     {
       "path": "checkpoints/radiosity/721/checkpoint.zstd.markers.json",
       "sha256": "871525178157b7690b0770cd0462a7e43ab491af15fc10d0dddf6c097edc4d79",
-      "size": 559548
+      "size": 559548,
+      "uploaded": true
     },
     {
       "path": "checkpoints/radiosity/756/checkpoint.zstd",
@@ -6269,7 +6428,8 @@
     {
       "path": "checkpoints/radiosity/756/checkpoint.zstd.markers.json",
       "sha256": "43114e20be4be8186cfac869d15373b907f9b17b0caf02778cbc0509d6d3188e",
-      "size": 636528
+      "size": 636528,
+      "uploaded": true
     },
     {
       "path": "checkpoints/radiosity/770/checkpoint.zstd",
@@ -6279,7 +6439,8 @@
     {
       "path": "checkpoints/radiosity/770/checkpoint.zstd.markers.json",
       "sha256": "a8d1c80b61fcc6387f26bca03126afdcf57c85a06cccbcf70bea0d1d8c079bdd",
-      "size": 569045
+      "size": 569045,
+      "uploaded": true
     },
     {
       "path": "checkpoints/radix/0/checkpoint.zstd",
@@ -6289,7 +6450,8 @@
     {
       "path": "checkpoints/radix/0/checkpoint.zstd.markers.json",
       "sha256": "440c6fbe5ea13fee85fc55380aff3e97bae5e9881d3839dc2e8d5c45f54d602d",
-      "size": 144507
+      "size": 144507,
+      "uploaded": true
     },
     {
       "path": "workloads/radix/sync-ranges.tsv",
@@ -6319,7 +6481,8 @@
     {
       "path": "checkpoints/radix/4/checkpoint.zstd.markers.json",
       "sha256": "38e528c7805ba4c50f16a3855b88b583cf4ced703d2723ae123e08415b3020f3",
-      "size": 525011
+      "size": 525011,
+      "uploaded": true
     },
     {
       "path": "checkpoints/raytrace/11/checkpoint.zstd",
@@ -6329,7 +6492,8 @@
     {
       "path": "checkpoints/raytrace/11/checkpoint.zstd.markers.json",
       "sha256": "2f685570390052b38af68365d4de4c672fb0c2d0d80c4266fb44a4b47c254b59",
-      "size": 603284
+      "size": 603284,
+      "uploaded": true
     },
     {
       "path": "workloads/raytrace/sync-ranges.tsv",
@@ -6359,7 +6523,8 @@
     {
       "path": "checkpoints/raytrace/12/checkpoint.zstd.markers.json",
       "sha256": "d1311088d35ef8346f5a6eab8165a3571635389fc307a224fd8d55e758115ce5",
-      "size": 659239
+      "size": 659239,
+      "uploaded": true
     },
     {
       "path": "checkpoints/volrend/0/checkpoint.zstd",
@@ -6369,7 +6534,8 @@
     {
       "path": "checkpoints/volrend/0/checkpoint.zstd.markers.json",
       "sha256": "1c51e01d97d43d992b5685bf6195880df5938e6d880654fa2fc300e18e1f6ec3",
-      "size": 441201
+      "size": 441201,
+      "uploaded": true
     },
     {
       "path": "workloads/volrend/sync-ranges.tsv",
@@ -6399,7 +6565,8 @@
     {
       "path": "checkpoints/volrend/4/checkpoint.zstd.markers.json",
       "sha256": "b681d679b416b8ba039459b151e82502b891618e1984cfe03c5dd0b4c30613aa",
-      "size": 499477
+      "size": 499477,
+      "uploaded": true
     },
     {
       "path": "checkpoints/water_nsquared/3/checkpoint.zstd",
@@ -6409,7 +6576,8 @@
     {
       "path": "checkpoints/water_nsquared/3/checkpoint.zstd.markers.json",
       "sha256": "e56718261bb504a56b2de6ae9724d6b986e532b52651cb0c0d0f7dbe7ba63933",
-      "size": 458240
+      "size": 458240,
+      "uploaded": true
     },
     {
       "path": "workloads/water_nsquared/sync-ranges.tsv",
@@ -6439,7 +6607,8 @@
     {
       "path": "checkpoints/water_nsquared/16/checkpoint.zstd.markers.json",
       "sha256": "558887430f3a63be7928809ebd694a13dc021afe3d44e6903a1472a9d1e78f38",
-      "size": 541766
+      "size": 541766,
+      "uploaded": true
     },
     {
       "path": "checkpoints/water_nsquared/20/checkpoint.zstd",
@@ -6449,7 +6618,8 @@
     {
       "path": "checkpoints/water_nsquared/20/checkpoint.zstd.markers.json",
       "sha256": "1979d9403c5ad8e509a8affd923ff2e539daa76cfad376d519da4c153c132010",
-      "size": 506924
+      "size": 506924,
+      "uploaded": true
     },
     {
       "path": "checkpoints/water_nsquared/21/checkpoint.zstd",
@@ -6459,7 +6629,8 @@
     {
       "path": "checkpoints/water_nsquared/21/checkpoint.zstd.markers.json",
       "sha256": "4212e83c13614503d033011700f420307af9e905a50e8c8429ba6c69533b08e8",
-      "size": 565489
+      "size": 565489,
+      "uploaded": true
     },
     {
       "path": "checkpoints/water_nsquared/25/checkpoint.zstd",
@@ -6469,7 +6640,8 @@
     {
       "path": "checkpoints/water_nsquared/25/checkpoint.zstd.markers.json",
       "sha256": "f72ec6777f840215380b2ca6d06a01f1549e50001bdf84afc421ca6833746cac",
-      "size": 570725
+      "size": 570725,
+      "uploaded": true
     },
     {
       "path": "checkpoints/water_nsquared/28/checkpoint.zstd",
@@ -6479,7 +6651,8 @@
     {
       "path": "checkpoints/water_nsquared/28/checkpoint.zstd.markers.json",
       "sha256": "0db21b1e7e5cbcff673b892f691ff255fbc92670819b78e41e5926ca04ea6e39",
-      "size": 480344
+      "size": 480344,
+      "uploaded": true
     },
     {
       "path": "checkpoints/water_nsquared/39/checkpoint.zstd",
@@ -6489,7 +6662,8 @@
     {
       "path": "checkpoints/water_nsquared/39/checkpoint.zstd.markers.json",
       "sha256": "9b7b44b232b1a328d164f403b2c50f9e9080258bfb1ad57e535dd881d9f99c15",
-      "size": 577989
+      "size": 577989,
+      "uploaded": true
     },
     {
       "path": "checkpoints/water_nsquared/45/checkpoint.zstd",
@@ -6499,7 +6673,8 @@
     {
       "path": "checkpoints/water_nsquared/45/checkpoint.zstd.markers.json",
       "sha256": "738daee998109ea4dd15d40ba89ae6f1d8fbe7eb92c7d07af6ed1111892b96ef",
-      "size": 530215
+      "size": 530215,
+      "uploaded": true
     },
     {
       "path": "checkpoints/water_nsquared/46/checkpoint.zstd",
@@ -6509,7 +6684,8 @@
     {
       "path": "checkpoints/water_nsquared/46/checkpoint.zstd.markers.json",
       "sha256": "80f002a22b50f0792121eb5b136304639308dceb33d1f71fe6ee42125f7194ff",
-      "size": 496502
+      "size": 496502,
+      "uploaded": true
     },
     {
       "path": "checkpoints/water_spatial/10/checkpoint.zstd",
@@ -6519,7 +6695,8 @@
     {
       "path": "checkpoints/water_spatial/10/checkpoint.zstd.markers.json",
       "sha256": "769d5dee103978f5cbd05999608da422e9682ff369562b6b345cb6844223a674",
-      "size": 590069
+      "size": 590069,
+      "uploaded": true
     },
     {
       "path": "workloads/water_spatial/sync-ranges.tsv",
@@ -6549,7 +6726,8 @@
     {
       "path": "checkpoints/water_spatial/16/checkpoint.zstd.markers.json",
       "sha256": "e120b6afd2e20ae389a07b80bd496e136a1d376c9319c6b7e8f89b63fab0278c",
-      "size": 610764
+      "size": 610764,
+      "uploaded": true
     },
     {
       "path": "checkpoints/water_spatial/30/checkpoint.zstd",
@@ -6559,7 +6737,8 @@
     {
       "path": "checkpoints/water_spatial/30/checkpoint.zstd.markers.json",
       "sha256": "b189f61127c238e48cf60815cd40176a5a6fb60e03f7a459f00728925beb1224",
-      "size": 615046
+      "size": 615046,
+      "uploaded": true
     },
     {
       "path": "checkpoints/water_spatial/35/checkpoint.zstd",
@@ -6569,7 +6748,8 @@
     {
       "path": "checkpoints/water_spatial/35/checkpoint.zstd.markers.json",
       "sha256": "59279e3f155e9fb1e0ac70cea796cb91cfbfe8460db7fbac1c26d47a142c2406",
-      "size": 695188
+      "size": 695188,
+      "uploaded": true
     }
   ],
   "blocked_cases": [
@@ -6602,5 +6782,9 @@
   "distribution_status": "CHECKPOINT_IMAGES_ONLY",
   "normal_exit_evidence": "prior QEMU restore only; not numeric oracle or performance accuracy",
   "checkpoint_mirror_root": "datasets/multi94",
-  "auxiliary_runtime_files_uploaded": false
+  "auxiliary_runtime_files_uploaded": false,
+  "support_files_published": {
+    "marker_sidecars": 84,
+    "restorer": "runtime/restorer.bin"
+  }
 }

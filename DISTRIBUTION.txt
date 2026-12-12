@@ -1,5 +1,6 @@
-Payload scope: checkpoint .zstd memory-image files only, plus existing numeric
-catalog metadata and tools. No auxiliary executable or runtime files added.
+Payload scope: checkpoint .zstd images, marker-count sidecars required for W/S/E
+restoration, and one matching restorer binary per dataset. No benchmark ELF,
+source files, or instruction-opcode layouts are included.
 
 Original SPLASH-2 source headers permit noncommercial use/copy/modification
 with retained notices but also explicitly restrict redistribution without
@@ -16,6 +17,7 @@ Upstream:
 No general software license is granted by this catalog for third-party
 contents. Before public payload publication, establish permission and retain
 applicable notices/source obligations for the benchmark and runtime components.
-The repository includes checkpoint image bytes and numeric catalog metadata.
-Standalone ELF files, opcode layouts and restorer binaries are not uploaded.
-Existing third-party copyright and redistribution terms remain applicable.
+The repository includes checkpoint image bytes, marker-count sidecars and the
+matching checkpoint restorer. Standalone ELF files, opcode layouts, source
+files and unrelated runtime files are not uploaded. Existing third-party
+copyright and redistribution terms remain applicable.

@@ -12,7 +12,10 @@
       "directory": "datasets/dcfg113/checkpoints",
       "checkpoint_bytes": 556039462,
       "uploaded_artifact_type": "checkpoint.zstd",
-      "auxiliary_runtime_files_uploaded": false
+      "auxiliary_runtime_files_uploaded": false,
+      "support_directory": "datasets/dcfg113",
+      "marker_sidecars": 100,
+      "restorer": "datasets/dcfg113/runtime/restorer.bin"
     },
     {
       "id": "single135",
@@ -31,7 +34,10 @@
       "directory": "datasets/single135/checkpoints",
       "checkpoint_bytes": 687046091,
       "uploaded_artifact_type": "checkpoint.zstd",
-      "auxiliary_runtime_files_uploaded": false
+      "auxiliary_runtime_files_uploaded": false,
+      "support_directory": "datasets/single135",
+      "marker_sidecars": 121,
+      "restorer": "datasets/single135/runtime/restorer.bin"
     },
     {
       "id": "multi94",
@@ -68,11 +74,17 @@
       "directory": "datasets/multi94/checkpoints",
       "checkpoint_bytes": 426085826,
       "uploaded_artifact_type": "checkpoint.zstd",
-      "auxiliary_runtime_files_uploaded": false
+      "auxiliary_runtime_files_uploaded": false,
+      "support_directory": "datasets/multi94",
+      "marker_sidecars": 84,
+      "restorer": "datasets/multi94/runtime/restorer.bin"
     }
   ],
-  "payload_scope": "checkpoint_zstd_images_only",
+  "payload_scope": "checkpoint_zstd_images_plus_marker_sidecars_and_matching_restorer",
   "checkpoint_images": 305,
   "checkpoint_bytes": 1669171379,
-  "dataset_version": "looppoint-20261211-v1"
+  "dataset_version": "looppoint-20261211-v1",
+  "restorers_published": 3,
+  "marker_sidecars_published": 305,
+  "auxiliary_program_files_uploaded": false
 }
