@@ -1,3 +1,7 @@
+See README.md for the complete marker-config generation and EMU commands.
+The commands in RESTORING A CHECKPOINT below are restore-only examples;
+they do not enable PC/count termination without LP_REGION_CONFIG.
+
 LoopPoint dual-hart SPLASH-2 checkpoint datasets
 
 Each W checkpoint directory contains exactly these three paired files:
@@ -64,3 +68,67 @@ The package verifier/prepare helper requires a complete local package,
 including executable, ELF, instruction layout and exclusion maps; the remote
 mirror intentionally contains only checkpoint images, marker sidecars,
 restorer and catalogs. No existing `/nfs/...` CI profile paths were changed.
+
+CONCURRENT SINGLE-EMU RUNS WITH INDEPENDENT MARKER CONFIGS
+Run from the park repository root in Bash. Replace EMU and the two LAYOUT
+paths with your actual dual-core FULL_BASIC_DIFF=1 build and matching original
+ELF layouts. No ELF/layout is included in this repository.
+
+  EMU=/absolute/path/to/emu-gsim
+  FFT_LAYOUT=/absolute/path/to/fft/instruction-layout.tsv
+  BARNES_LAYOUT=/absolute/path/to/barnes/instruction-layout.tsv
+  FFT_RUN=$(mktemp -d /tmp/park-fft-0.XXXXXX)
+  BARNES_RUN=$(mktemp -d /tmp/park-barnes-33.XXXXXX)
+
+Generate one config for each representative before starting either EMU:
+
+  python3 tools/checkpoints.py \
+    --root datasets/single135 --catalog catalog/single135.json --case fft/0 \
+    --config-out "$FFT_RUN/region.cfg" --no-diff \
+    --instruction-layout "$FFT_LAYOUT" || exit 1
+
+  python3 tools/checkpoints.py \
+    --root datasets/single135 --catalog catalog/single135.json --case barnes/33 \
+    --config-out "$BARNES_RUN/region.cfg" --no-diff \
+    --instruction-layout "$BARNES_LAYOUT" || exit 1
+
+Launch independent processes. Each receives its OWN LP_REGION_CONFIG; these
+per-command environment assignments do not overwrite another process's config.
+LP_QEMU_CONTROL=keep-timers handles workload notifications without changing
+timer state. Marker baselines were copied from each W snapshot into region.cfg.
+
+  LP_REGION_CONFIG="$FFT_RUN/region.cfg" \
+  LP_QEMU_CONTROL=keep-timers \
+  "$EMU" -i datasets/single135/checkpoints/fft/0/checkpoint.zstd \
+    -r datasets/single135/checkpoints/fft/0/restorer.bin --overwrite-auto=1 \
+    --no-diff --ram-size=512MB \
+    > "$FFT_RUN/stdout.log" 2> "$FFT_RUN/stderr.log" &
+  FFT_PID=$!
+
+  LP_REGION_CONFIG="$BARNES_RUN/region.cfg" \
+  LP_QEMU_CONTROL=keep-timers \
+  "$EMU" -i datasets/single135/checkpoints/barnes/33/checkpoint.zstd \
+    -r datasets/single135/checkpoints/barnes/33/restorer.bin --overwrite-auto=1 \
+    --no-diff --ram-size=512MB \
+    > "$BARNES_RUN/stdout.log" 2> "$BARNES_RUN/stderr.log" &
+  BARNES_PID=$!
+
+Wait for both and retain separate exit codes (safe with set -e):
+
+  FFT_RC=0
+  BARNES_RC=0
+  wait "$FFT_PID" || FFT_RC=$?
+  wait "$BARNES_PID" || BARNES_RC=$?
+  printf 'fft exit=%s output=%s\n' "$FFT_RC" "$FFT_RUN"
+  printf 'barnes exit=%s output=%s\n' "$BARNES_RC" "$BARNES_RUN"
+
+Each output directory receives its own region-end.json at E. Check that it
+contains REGION_END_REACHED and the expected S/E PC/counts; process exit zero
+alone is not a valid ROI receipt. No-diff does not validate CPU correctness.
+
+For DRAMsim3 builds, supply the same --dramsim3-ini as your CI and give each
+process a DIFFERENT --dramsim3-outdir, for example "$FFT_RUN/dramsim3" and
+"$BARNES_RUN/dramsim3" (create those directories first). For differential
+runs, generate configs without --no-diff and replace the EMU's --no-diff with
+--diff /absolute/path/to/multicore-nemu.so. S/E termination always requires
+LP_REGION_CONFIG. Existing CI already sets it automatically per child process.

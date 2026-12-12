@@ -88,12 +88,13 @@ def verify(root):
     return manifest
 
 
-def config(root, case, counts, output, no_diff):
+def config(root, case, counts, output, no_diff, instruction_layout=None, exclusions=None):
     result = {'version': 3, 'region': int(case['representative']),
               'app_begin': case['app_begin'], 'app_end': case['app_end'],
               'warmup_regions': case['warmup_regions'], 'output': str(output),
-              'effective_diagnostics': 1,
-              'effective_exclude_ranges': str(local(root, case['exclusions']['path']))}
+              'effective_diagnostics': 1 if exclusions else 0}
+    if exclusions:
+        result['effective_exclude_ranges'] = str(Path(exclusions).resolve())
     for prefix, label in [('start', 'S'), ('end', 'E')]:
         marker = case[label]
         result.update({prefix + '_pc': marker['pc'], prefix + '_count': int(marker['count']),
@@ -103,7 +104,10 @@ def config(root, case, counts, output, no_diff):
         if case.get(key) is not None:
             result[key] = case[key]
     if no_diff:
-        result['instruction_layout'] = str(local(root, 'workloads/' + case['workload'] + '/instruction-layout.tsv'))
+        layout = Path(instruction_layout) if instruction_layout else local(root, 'workloads/' + case['workload'] + '/instruction-layout.tsv')
+        if not layout.is_file():
+            raise ValueError('no-diff requires --instruction-layout from the matching ELF')
+        result['instruction_layout'] = str(layout.resolve())
     return result
 
 
@@ -113,9 +117,48 @@ def main():
     parser.add_argument('--prepare', type=Path)
     parser.add_argument('--workloads', default='')
     parser.add_argument('--no-diff', action='store_true')
+    parser.add_argument('--catalog', type=Path, help='portable catalog/SET.json for a checkpoint-only mirror')
+    parser.add_argument('--case', help='representative ID such as fft/0')
+    parser.add_argument('--config-out', type=Path)
+    parser.add_argument('--instruction-layout', type=Path, help='required by DUT-only mode; must match pinned ELF')
+    parser.add_argument('--exclusions', type=Path, help='optional local sync PC-range map for effective-work diagnostics')
     args = parser.parse_args()
     try:
         root = args.root.resolve()
+        if args.catalog:
+            if not args.case or not args.config_out:
+                raise ValueError('--catalog mode requires --case and --config-out')
+            manifest = read(args.catalog)
+            matches = [c for c in manifest['cases'] if c['case_id'] == args.case]
+            if len(matches) != 1:
+                raise ValueError('representative not found or duplicated in catalog')
+            case = matches[0]
+            if case['blocked_reasons']:
+                raise ValueError('representative blocked: ' + ','.join(case['blocked_reasons']))
+            for key in ['checkpoint', 'marker_snapshot', 'restorer']:
+                item = case[key]
+                path = local(root, item['path'])
+                if path.stat().st_size != item['size'] or digest(path) != item['sha256']:
+                    raise ValueError('uploaded checkpoint support artifact changed: ' + item['path'])
+            counts = {int(pc, 0): int(n) for pc, n in read(local(root, case['marker_snapshot']['path']))['pc_counts'].items()}
+            issues = marker_issues(case, counts)
+            if issues:
+                raise ValueError('W marker baseline mismatch: ' + ','.join(issues))
+            output = args.config_out.resolve()
+            output.parent.mkdir(parents=True, exist_ok=True)
+            values = config(root, case, counts, output.parent/'region-end.json', args.no_diff,
+                            args.instruction_layout, args.exclusions)
+            if (output.parent/'region-end.json').exists():
+                raise ValueError('receipt exists; choose a fresh run directory')
+            with output.open('x') as stream:
+                stream.write(''.join(f'{key} {value}\n' for key, value in values.items()))
+            print(json.dumps({'status':'REGION_CONFIG_READY','case_id':args.case,
+                              'checkpoint':str(local(root,case['checkpoint']['path'])),
+                              'restorer':str(local(root,case['restorer']['path'])),
+                              'marker_snapshot':str(local(root,case['marker_snapshot']['path'])),
+                              'config':str(output),'differential_checking':not args.no_diff,
+                              'effective_work_filtering_configured':bool(args.exclusions)},indent=2))
+            return 0
         manifest = verify(root)
         selected = set(filter(None, (w.strip() for w in args.workloads.split(',')))) or set(manifest['workloads'])
         if not selected <= set(manifest['workloads']):
@@ -131,7 +174,7 @@ def main():
                 directory = out / case['case_id']
                 directory.mkdir(parents=True)
                 counts = {int(pc, 0): int(n) for pc, n in read(local(root, case['marker_snapshot']['path']))['pc_counts'].items()}
-                values = config(root, case, counts, directory / 'region-end.json', args.no_diff)
+                values = config(root, case, counts, directory / 'region-end.json', args.no_diff, args.instruction_layout, args.exclusions)
                 path = directory / 'region.cfg'
                 path.write_text(''.join(f'{k} {v}\n' for k, v in values.items()))
                 prepared.append({'case_id': case['case_id'], 'config': str(path),
